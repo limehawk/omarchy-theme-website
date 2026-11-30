@@ -58,6 +58,7 @@
     },
     {
       "name": "Anonymous",
+      "dead": true,
       "url": "https://github.com/j4v3l/omarchy-anonymous-theme"
     },
     {
