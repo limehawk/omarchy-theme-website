@@ -106,6 +106,10 @@
       "url": "https://github.com/leaflessbranch/omarchy-apollo-after-dark-theme"
     },
     {
+      "name": "Aquarelle",
+      "url": "https://github.com/itscallssh/omarchy-aquarelle-theme"
+    },
+    {
       "name": "Arc Blueberry",
       "url": "https://github.com/vale-c/omarchy-arc-blueberry"
     },
@@ -304,6 +308,10 @@
     {
       "name": "Biscuit de Mar Dark",
       "url": "https://github.com/OldJobobo/omarchy-biscuit-de-mar-dark-theme"
+    },
+    {
+      "name": "Bismuth",
+      "url": "https://github.com/itscallssh/omarchy-bismuth-theme"
     },
     {
       "name": "Black Arch",
@@ -868,6 +876,10 @@
       "url": "https://github.com/jeffmtb/omarchy-ember-drive-theme"
     },
     {
+      "name": "Ember Hollow",
+      "url": "https://github.com/X15964623340/omarchy-ember-hollow-theme"
+    },
+    {
       "name": "Ember n Ash",
       "url": "https://github.com/Hydradevx/omarchy-ember-n-ash-theme"
     },
@@ -1175,6 +1187,10 @@
     {
       "name": "Halloween",
       "url": "https://github.com/PuroDelphi/omarchy-theme-halloween-theme"
+    },
+    {
+      "name": "Halo",
+      "url": "https://github.com/itscallssh/omarchy-halo-theme"
     },
     {
       "name": "Harbor",
@@ -2152,6 +2168,10 @@
       "url": "https://github.com/mattbbia/railroad-visions-omarchy"
     },
     {
+      "name": "Rain Shift",
+      "url": "https://github.com/itscallssh/omarchy-rainshift-theme"
+    },
+    {
       "name": "Rainynight",
       "url": "https://github.com/atif-1402/omarchy-rainynight-theme"
     },
@@ -2382,6 +2402,10 @@
     {
       "name": "Slate Dark",
       "url": "https://github.com/demian0311/omarchy-slate-dark-theme"
+    },
+    {
+      "name": "Slate Fog",
+      "url": "https://github.com/itscallssh/omarchy-slatefog-theme"
     },
     {
       "name": "Slate Light",
@@ -2717,6 +2741,10 @@
       "name": "Untitled",
       "dead": true,
       "url": "https://github.com/niraletter/omarchy-untitled-theme"
+    },
+    {
+      "name": "Urushi",
+      "url": "https://github.com/itscallssh/omarchy-urushi-theme"
     },
     {
       "name": "USA",
