@@ -2,11 +2,17 @@ name: Submit a Theme
 description: Add your Omarchy theme to the gallery. Paste the repo URL and you're done.
 labels: ["theme-submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Your repo needs a `colors.toml` (or `alacritty.toml`) at the root. A `preview.png` is recommended.
+
+        Naming the repo `omarchy-<name>-theme` is optional but recommended so the Omarchy theme picker shows `<name>`. Other names are fine if Omarchy can derive a usable install name: it strips an optional leading `omarchy-` and trailing `-theme`, lowercases the result, and requires `^[a-z0-9_][a-z0-9._+-]*$`. A repo named only `omarchy` is not usable.
   - type: input
     id: repo_url
     attributes:
       label: GitHub Repository URL
-      placeholder: https://github.com/username/my-omarchy-theme
+      placeholder: https://github.com/username/omarchy-my-theme
     validations:
       required: true
   - type: textarea

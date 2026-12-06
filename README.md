@@ -28,7 +28,7 @@
 
 Have a theme you'd like listed? [Open a submission](https://github.com/limehawk/omarchy-theme-website/issues/new?template=submit-theme.yml) — just provide your repo URL and theme name.
 
-Your repo needs a `colors.toml` at the root with the standard Omarchy color keys. A `preview.png` and `README.md` are recommended. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+Your repo needs a `colors.toml` at the root with the standard Omarchy color keys. A `preview.png` and `README.md` are recommended. Naming the repo `omarchy-<name>-theme` is optional but recommended so the Omarchy picker shows `<name>`; any repo name is fine if Omarchy can derive a usable install name from it (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Request a Theme
 

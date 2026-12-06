@@ -6,9 +6,15 @@ Want your Omarchy theme listed on [omarchytheme.com](https://omarchytheme.com)?
 
 [Open a theme submission](https://github.com/limehawk/omarchy-theme-website/issues/new?template=submit-theme.yml) — just provide your GitHub repo URL and theme name. Once approved, the scraper picks it up and your theme appears on the site.
 
+## Repository name
+
+Name the repo however you like, so long as Omarchy can turn that name into a usable install name. `omarchy-theme-install` strips an optional leading `omarchy-` and an optional trailing `-theme` from the repository basename, lowercases the result, and requires it to match `^[a-z0-9_][a-z0-9._+-]*$`. A repo named only `omarchy` is not usable — the picker would just show "omarchy".
+
+The `omarchy-<name>-theme` pattern is recommended (it is what the [Omarchy manual](https://learn.omacom.io/2/the-omarchy-manual/90/extra-themes) uses) so the theme picker shows `<name>`, but it is not required.
+
 ## Theme Requirements
 
-Your repo must contain a `colors.toml` at the root with the standard Omarchy color keys:
+Your repo must contain a `colors.toml` or `alacritty.toml` at the root. If you include `colors.toml`, use the standard Omarchy color keys:
 
 ```toml
 accent = "#hexcolor"
