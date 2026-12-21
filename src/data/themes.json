@@ -2646,7 +2646,8 @@
     },
     {
       "name": "TempleOS",
-      "url": "https://github.com/noisyloop/omachy-templeos-theme"
+      "url": "https://github.com/noisyloop/omachy-templeos-theme",
+      "dead": true
     },
     {
       "name": "Terafox",
