@@ -1586,6 +1586,10 @@
       "url": "https://github.com/HANCORE-linux/omarchy-mechanoonna-theme"
     },
     {
+      "name": "Megaton",
+      "url": "https://github.com/chosenITman/omarchy-megaton-theme"
+    },
+    {
       "name": "Melange Dark",
       "url": "https://github.com/xvvhang/omarchy-melange-dark-theme"
     },
@@ -1616,6 +1620,10 @@
     {
       "name": "Middle Earth",
       "url": "https://github.com/LioHeimberg/omarchy-middle-earth-theme"
+    },
+    {
+      "name": "Middle Earth (Complete Suite)",
+      "url": "https://github.com/techaeris/omarchy-theme-middle-earth"
     },
     {
       "name": "Midnight",
@@ -1734,6 +1742,10 @@
       "url": "https://github.com/mwaltzer/omarchy-nagai-twilight-theme"
     },
     {
+      "name": "Nancy Grace Roman Space Telescope",
+      "url": "https://github.com/trevritchie/omarchy-nancy-grace-roman-theme"
+    },
+    {
       "name": "Nature Dark",
       "url": "https://github.com/JafarShamzsi/omarchy-nature-dark-theme"
     },
@@ -1823,8 +1835,16 @@
       "url": "https://github.com/craigderington/omarchy-no-mans-sky-theme"
     },
     {
+      "name": "Noctalia",
+      "url": "https://github.com/AlxWolfenstein97/omarchy-noctalia-theme"
+    },
+    {
       "name": "Noctua",
       "url": "https://github.com/othavi0/omarchy-noctua-theme"
+    },
+    {
+      "name": "Nocturne Of Steel And Glass",
+      "url": "https://github.com/ggregoro/omarchy-nocturne-of-steel-and-glass-theme"
     },
     {
       "name": "Noir",
@@ -2236,6 +2256,10 @@
       "url": "https://github.com/IlTere/omarchy-rgb-bubble-theme"
     },
     {
+      "name": "Rhuidean",
+      "url": "https://github.com/BVisagie/omarchy-rhuidean-theme"
+    },
+    {
       "name": "Ringside Royalty",
       "url": "https://github.com/Gleasonmt/omarchy-ringside-royalty-theme"
     },
@@ -2592,6 +2616,14 @@
       "url": "https://github.com/ElijahL/omarchy-saule-theme"
     },
     {
+      "name": "Tahoe Day",
+      "url": "https://github.com/paradoxeee/omarchy-tahoe-day-theme"
+    },
+    {
+      "name": "Tahoe Night",
+      "url": "https://github.com/paradoxeee/omarchy-tahoe-night-theme"
+    },
+    {
       "name": "Taikami",
       "url": "https://github.com/SamuelCam14/taikami"
     },
@@ -2603,6 +2635,10 @@
       "name": "Tekk-o-ween",
       "dead": true,
       "url": "https://github.com/joaquinmeza/omarchy-tekk-o-ween-theme"
+    },
+    {
+      "name": "Tel'aran'rhiod",
+      "url": "https://github.com/BVisagie/omarchy-telaranrhiod-theme"
     },
     {
       "name": "Temerald",
@@ -2643,6 +2679,10 @@
     {
       "name": "Tesla Roadster",
       "url": "https://github.com/xvvhang/omarchy-tesla-roadster-theme"
+    },
+    {
+      "name": "The Great Cities",
+      "url": "https://github.com/BVisagie/omarchy-the-great-cities-theme"
     },
     {
       "name": "The Hive",
