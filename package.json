@@ -13,12 +13,12 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
-    "marked": "^18.4.1",
-    "sanitize-html": "^2.18.2",
+    "astro": "^7.5.2",
+    "marked": "^18.4.2",
+    "sanitize-html": "^2.19.0",
     "sharp": "^0.35.6",
     "smol-toml": "^1.9.1",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.1"
   }
 }
