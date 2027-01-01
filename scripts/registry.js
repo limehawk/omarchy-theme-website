@@ -15,7 +15,9 @@ export function parseOwnerRepo(url) {
   return { owner: m[1], repo: m[2] };
 }
 
+// A curated entry carries its own slug when its repo name would clash with another theme's.
 export function entrySlug(entry) {
+  if (entry.slug) return entry.slug;
   const { owner, repo } = parseOwnerRepo(entry.url);
   if (entry.is_builtin && entry.path) return slugify(entry.path.split("/").pop());
   const slug = slugFromRepo(repo);
@@ -36,7 +38,7 @@ export function registryEntries(registry) {
     const url = t.url.replace(/\/$/, "");
     const baseSlug = slugFromRepo(parseOwnerRepo(url).repo);
     const overlaysBuiltin = builtinSlugs.has(baseSlug) ? baseSlug : undefined;
-    entries.push({ url, name: t.name, is_builtin: false, is_curated: true, overlays_builtin: overlaysBuiltin });
+    entries.push({ url, name: t.name, is_builtin: false, is_curated: true, overlays_builtin: overlaysBuiltin, slug: t.slug });
   }
   return entries;
 }

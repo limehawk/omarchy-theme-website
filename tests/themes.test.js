@@ -9,6 +9,7 @@ import {
   themeStaticPaths,
 } from "../src/lib/themes.js";
 import { DEAD_AFTER_404S, load404Strikes } from "../scripts/scrape-404s.js";
+import { entrySlug, registryEntries } from "../scripts/registry.js";
 
 test("dead registry urls are dropped from live themes", () => {
   const raw = loadRawThemes();
@@ -40,4 +41,13 @@ test("loadLiveThemes is omitDead then omitDown of the committed JSON", () => {
   const live = loadLiveThemes();
   expect(live.map((t) => t.slug)).toEqual(expected.map((t) => t.slug));
   expect(live.length).toBeGreaterThan(10);
+});
+
+test("every listed theme has its own page slug and repo", () => {
+  const entries = registryEntries(loadRegistry());
+  const slugs = entries.map(entrySlug);
+  expect(slugs.filter((s, i) => slugs.indexOf(s) !== i)).toEqual([]);
+  expect(slugs.filter((s) => !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s))).toEqual([]);
+  const urls = loadRegistry().curated.map((t) => normalizeGithubUrl(t.url));
+  expect(urls.filter((u, i) => urls.indexOf(u) !== i)).toEqual([]);
 });
