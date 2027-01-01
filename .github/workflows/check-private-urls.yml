@@ -1,0 +1,30 @@
+name: Check for private URLs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # The pattern is built from the repo name so the address is never written here.
+      # Prints file names only, so the log does not repeat it either.
+      - name: Fail if a non-production site URL is committed
+        run: |
+          status=0
+          git grep -lIiF "${GITHUB_REPOSITORY#*/}.pages.dev" || status=$?
+          case $status in
+            0) echo "::error::Non-production site URL found in the files above. Use https://omarchytheme.com."; exit 1 ;;
+            1) echo "Clean." ;;
+            *) exit "$status" ;;
+          esac
