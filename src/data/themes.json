@@ -1,8 +1,21 @@
 {
   "curated": [
     {
+      "name": "01",
+      "url": "https://github.com/OldJobobo/omarchy-01-theme"
+    },
+    {
       "name": "1800",
       "url": "https://github.com/simoz/omarchy-1800-theme"
+    },
+    {
+      "name": "1984",
+      "url": "https://github.com/ahad26/omarchy-1984-theme"
+    },
+    {
+      "name": "1984",
+      "url": "https://github.com/NiWe03/omarchy-1984-theme",
+      "slug": "1984-niwe03"
     },
     {
       "name": "2 Haxorz",
@@ -13,6 +26,10 @@
       "url": "https://github.com/eliasstravik/omarchy-2049-theme"
     },
     {
+      "name": "605 Dark",
+      "url": "https://github.com/keylimesoda/omarchy-605-dark-theme"
+    },
+    {
       "name": "851",
       "url": "https://github.com/pedroresende/omarchy-851-theme"
     },
@@ -21,12 +38,29 @@
       "url": "https://github.com/craigderington/omarchy-scanner-darkly-theme"
     },
     {
+      "name": "A Stranger Theme",
+      "url": "https://github.com/District-cHAP9Y/a-stranger-theme"
+    },
+    {
+      "name": "Aacidity",
+      "url": "https://github.com/varrtto/omarchy-aacidity-theme"
+    },
+    {
       "name": "Aamis",
       "url": "https://github.com/vyrx-dev/omarchy-aamis-theme"
     },
     {
       "name": "Abstract Black",
       "url": "https://github.com/devSviat/omarchy-abstract-black-theme"
+    },
+    {
+      "name": "Abyss",
+      "url": "https://github.com/dmitriichumakov/omarchy-abyss-theme"
+    },
+    {
+      "name": "Abyss",
+      "url": "https://github.com/yohan-correia/omarchy-abyss-theme",
+      "slug": "abyss-yohan-correia"
     },
     {
       "name": "Abyssal Cartographer",
@@ -41,12 +75,32 @@
       "url": "https://github.com/jaredb1011/omarchy-adrift-theme"
     },
     {
+      "name": "Advent",
+      "url": "https://github.com/crueber/omarchy-advent-theme"
+    },
+    {
+      "name": "Aegean Sunset",
+      "url": "https://github.com/vespovios/omarchy-aegean-sunset-theme"
+    },
+    {
       "name": "Aetheria",
       "url": "https://github.com/JJDizz1L/aetheria"
     },
     {
+      "name": "Afterglow",
+      "url": "https://github.com/shaggyrs6-netizen/omarchy-afterglow-theme"
+    },
+    {
       "name": "Agentuity",
       "url": "https://github.com/rblalock/omarchy-agentuity.theme"
+    },
+    {
+      "name": "Agro Punk",
+      "url": "https://github.com/dankunk/omarchy-agro-punk-theme"
+    },
+    {
+      "name": "ai-robot-theme",
+      "url": "https://github.com/Fake-nerd/omarchy-ai-robot-theme"
     },
     {
       "name": "Akaito",
@@ -57,16 +111,48 @@
       "url": "https://github.com/Grenish/omarchy-akane-theme"
     },
     {
+      "name": "akulka",
+      "url": "https://github.com/l1lG1tPain/omarchy-akulka-theme"
+    },
+    {
       "name": "Alberta",
       "url": "https://github.com/dmcarrington/omarchy-alberta-theme"
+    },
+    {
+      "name": "Alchemy",
+      "url": "https://github.com/nico-m-dev/omarchy-alchemy-theme"
+    },
+    {
+      "name": "aleksandrgrizzly",
+      "url": "https://github.com/aleksandrgrizzly/omarchy-coffee-house-theme"
     },
     {
       "name": "All Hallows Eve",
       "url": "https://github.com/guilhermetk/omarchy-all-hallows-eve-theme"
     },
     {
+      "name": "Alpenglow",
+      "url": "https://github.com/peteonrails/omarchy-alpenglow-theme"
+    },
+    {
+      "name": "Alpine 60",
+      "url": "https://github.com/OldJobobo/omarchy-alpine-60-theme"
+    },
+    {
+      "name": "Altair",
+      "url": "https://github.com/signaldirective/altair"
+    },
+    {
+      "name": "Amarena",
+      "url": "https://github.com/oliverwiemers/omarchy-amarena-theme"
+    },
+    {
       "name": "Amber Console",
       "url": "https://github.com/zigmoo/omarchy-amber-console-theme"
+    },
+    {
+      "name": "Amber Console v2",
+      "url": "https://github.com/bjarneo/omarchy-amber-console-v2-theme"
     },
     {
       "name": "Amberbyte",
@@ -81,8 +167,36 @@
       "url": "https://github.com/atif-1402/omarchy-amekoji-theme"
     },
     {
+      "name": "American Heartland",
+      "url": "https://github.com/crueber/omarchy-american-heartland-theme"
+    },
+    {
+      "name": "Amethyst ASCII",
+      "url": "https://github.com/shikhar-1bit/omarchy-amethyst-ascii-theme"
+    },
+    {
       "name": "Amstrad CPC 464",
       "url": "https://github.com/DavidSom-IT/amstrad-cpc464"
+    },
+    {
+      "name": "An Omarchy New Year",
+      "url": "https://github.com/owenwexler/omarchy-an-omarchy-new-year-theme"
+    },
+    {
+      "name": "Animated ASCII Hands",
+      "url": "https://github.com/shikhar-1bit/omarchy-ascii-hands-theme"
+    },
+    {
+      "name": "Anime",
+      "url": "https://github.com/Foxems/omarchy-anime-theme"
+    },
+    {
+      "name": "Anime Bunny Girl",
+      "url": "https://github.com/yourksatra/anime-bunny-girl-theme"
+    },
+    {
+      "name": "Anna Karenina",
+      "url": "https://github.com/elwoodradley/omarchy-anna-karenina-theme"
     },
     {
       "name": "Anonymous",
@@ -94,8 +208,24 @@
       "url": "https://github.com/simoz/omarchy-another-world-theme"
     },
     {
+      "name": "Anwar",
+      "url": "https://github.com/ahad26/omarchy-anwar-theme"
+    },
+    {
+      "name": "Aonagi",
+      "url": "https://github.com/OldJobobo/omarchy-aonagi-theme"
+    },
+    {
+      "name": "Apex",
+      "url": "https://github.com/Kernlux/omarchy-apex-theme"
+    },
+    {
       "name": "Apexer",
       "url": "https://github.com/anuj-kosambi/omarchy-apexer-theme"
+    },
+    {
+      "name": "Aphelion",
+      "url": "https://github.com/oliverwiemers/omarchy-aphelion-theme"
     },
     {
       "name": "Apocalypse",
@@ -106,8 +236,24 @@
       "url": "https://github.com/leaflessbranch/omarchy-apollo-after-dark-theme"
     },
     {
+      "name": "Aqua",
+      "url": "https://github.com/dedeanth/omarchy-aqua-theme"
+    },
+    {
+      "name": "Aqua Dark",
+      "url": "https://github.com/dedeanth/omarchy-aqua-dark-theme"
+    },
+    {
+      "name": "Aqua Daydream",
+      "url": "https://github.com/OldJobobo/omarchy-aqua-daydream-theme"
+    },
+    {
       "name": "Aquarelle",
       "url": "https://github.com/itscallssh/omarchy-aquarelle-theme"
+    },
+    {
+      "name": "Arasaka Corp",
+      "url": "https://github.com/Xkalin1990/omarchy-arasaka-corp-theme"
     },
     {
       "name": "Arc Blueberry",
@@ -122,12 +268,24 @@
       "url": "https://github.com/rondilley/omarchy-arc_raiders-theme"
     },
     {
+      "name": "Arcade Dusk",
+      "url": "https://github.com/jocahdj/omarchy-arcade-dusk-theme"
+    },
+    {
+      "name": "Arch Reactor",
+      "url": "https://github.com/leoreinaux/omarchy-arch-reactor-theme"
+    },
+    {
       "name": "ArchRiot",
       "url": "https://github.com/CyphrRiot/omarchy-archriot-theme"
     },
     {
       "name": "Archwave",
       "url": "https://github.com/davidguttman/archwave"
+    },
+    {
+      "name": "Arda",
+      "url": "https://github.com/nathankramm/omarchy-arda-theme"
     },
     {
       "name": "Argentina",
@@ -138,12 +296,32 @@
       "url": "https://github.com/santiagoei/omarchy-argentina-light"
     },
     {
+      "name": "Arles",
+      "url": "https://github.com/elwoodradley/omarchy-arles-theme"
+    },
+    {
       "name": "Arquibancada",
       "url": "https://github.com/JohnRenatoDev/omarchy-arquibancada-theme"
     },
     {
+      "name": "Artiql",
+      "url": "https://github.com/dainichiro/omarchy-artiql-theme"
+    },
+    {
+      "name": "Artiql Light",
+      "url": "https://github.com/dainichiro/omarchy-artiql-light-theme"
+    },
+    {
       "name": "Artzen",
       "url": "https://github.com/tahfizhabib/omarchy-artzen-theme"
+    },
+    {
+      "name": "Asayake",
+      "url": "https://github.com/TammyX44/omarchy-asayake-theme"
+    },
+    {
+      "name": "ASCII",
+      "url": "https://github.com/bjarneo/omarchy-ascii-theme"
     },
     {
       "name": "Ash",
@@ -154,8 +332,28 @@
       "url": "https://github.com/sspaeti/omarchy-asia-neon-theme"
     },
     {
+      "name": "Asimov",
+      "url": "https://github.com/bjcatar/omarchy-theme-asimov"
+    },
+    {
+      "name": "Asimov Robots",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-asimov-robots-theme"
+    },
+    {
       "name": "Asphalt Legends",
       "url": "https://github.com/AlxWolfenstein97/omarchy-asphalt-legends-theme"
+    },
+    {
+      "name": "Asteroids",
+      "url": "https://github.com/advocu/omarchy-asteroids-theme"
+    },
+    {
+      "name": "Astra",
+      "url": "https://github.com/berrimi/omarchy-astra-theme"
+    },
+    {
+      "name": "Astra Prism",
+      "url": "https://github.com/leoreinaux/omarchy-astra-prism-theme"
     },
     {
       "name": "Astral",
@@ -170,6 +368,10 @@
       "url": "https://github.com/JamsMendez/omarchy-astrodark-theme"
     },
     {
+      "name": "Ataraxia",
+      "url": "https://github.com/nmyers217/omarchy-ataraxia-theme"
+    },
+    {
       "name": "Atari",
       "url": "https://github.com/atif-1402/omarchy-atari-theme"
     },
@@ -180,6 +382,10 @@
     {
       "name": "Atlas Deco",
       "url": "https://github.com/mass6/omarchy-atlas-deco-theme"
+    },
+    {
+      "name": "Atomic Pulp",
+      "url": "https://github.com/StaleUser0101/omarchy-atomic-pulp-theme"
     },
     {
       "name": "Aura",
@@ -198,44 +404,112 @@
       "url": "https://github.com/thevideinfra/omarchy-aurora-theme"
     },
     {
+      "name": "Aurora Christmas",
+      "url": "https://github.com/shawnyeager/omarchy-aurora-christmas-theme"
+    },
+    {
+      "name": "Aurora Veil",
+      "url": "https://github.com/elazarza/omarchy-aurora-veil-theme"
+    },
+    {
+      "name": "Australia",
+      "url": "https://github.com/FarzadHayat/omarchy-australia-theme"
+    },
+    {
       "name": "Australiana",
       "url": "https://github.com/BennetMC2/omarchy-australiana-theme"
+    },
+    {
+      "name": "Autochrome",
+      "url": "https://github.com/oliverwiemers/omarchy-autochrome-theme"
     },
     {
       "name": "Autumn",
       "url": "https://github.com/SirJul1337/omarchy-autumn-theme"
     },
     {
+      "name": "Autumn Dark",
+      "url": "https://github.com/chipkoziara/omarchy-autumn-dark"
+    },
+    {
       "name": "Awakening",
       "url": "https://github.com/OldJobobo/omarchy-awakening-theme"
+    },
+    {
+      "name": "Awe",
+      "url": "https://github.com/xtiang7c0/omarchy-awe-theme"
     },
     {
       "name": "Ayaka",
       "url": "https://github.com/abhijeet-swami/omarchy-ayaka-theme"
     },
     {
+      "name": "Ayrton Senna",
+      "url": "https://github.com/leoreinaux/omarchy-ayrton-senna-theme"
+    },
+    {
+      "name": "Ayrton Senna Night",
+      "url": "https://github.com/leoreinaux/omarchy-ayrton-senna-night-theme"
+    },
+    {
       "name": "Ayu Dark",
       "url": "https://github.com/fdidron/omarchy-ayu-dark-theme"
+    },
+    {
+      "name": "Ayu Dark v2",
+      "url": "https://github.com/bjarneo/omarchy-ayu-dark-v2-theme"
     },
     {
       "name": "Ayu Light",
       "url": "https://github.com/fdidron/omarchy-ayu-light-theme"
     },
     {
+      "name": "Ayu Light v2",
+      "url": "https://github.com/bjarneo/omarchy-ayu-light-v2-theme"
+    },
+    {
       "name": "Ayu Mirage",
       "url": "https://github.com/fdidron/omarchy-ayu-mirage-theme"
+    },
+    {
+      "name": "Ayu Mirage v2",
+      "url": "https://github.com/bjarneo/omarchy-ayu-mirage-v2-theme"
     },
     {
       "name": "Azure",
       "url": "https://github.com/tahfizhabib/omarchy-azure-theme"
     },
     {
+      "name": "Azure Automaton",
+      "url": "https://github.com/hexawulf/omarchy-azure-automaton"
+    },
+    {
+      "name": "Azure Desert (蒼漠澄空)",
+      "url": "https://github.com/hexawulf/omarchy-azure-desert-theme"
+    },
+    {
       "name": "Azure Glow",
       "url": "https://github.com/Hydradevx/omarchy-azure-glow-theme"
     },
     {
+      "name": "Babel",
+      "url": "https://github.com/G-Pappas/omarchy-babel-theme"
+    },
+    {
       "name": "Bad Hand",
       "url": "https://github.com/bjornramberg/omarchy-bad-hand-theme"
+    },
+    {
+      "name": "Badlands Echoes",
+      "url": "https://github.com/crueber/omarchy-badlands-echoes-theme"
+    },
+    {
+      "name": "Ballet Studio",
+      "url": "https://github.com/NososAnosos/omarchy-ballet-studio-theme"
+    },
+    {
+      "name": "Baltic Winter",
+      "url": "https://github.com/hyacinthus-b/omarchy-baltic-winter-theme"
     },
     {
       "name": "Banish",
@@ -258,8 +532,17 @@
       "url": "https://github.com/afterdamage/omarchy-basileous-dark-theme"
     },
     {
+      "name": "Basileous Light",
+      "url": "https://github.com/basileoustheme/omarchy-basileous-light-theme"
+    },
+    {
       "name": "Batman",
       "url": "https://github.com/OldJobobo/omarchy-batman-theme"
+    },
+    {
+      "name": "Batman Theme",
+      "url": "https://github.com/pawanzZ/omarchy-batman-theme",
+      "slug": "batman-pawanzz"
     },
     {
       "name": "Batou",
@@ -268,6 +551,10 @@
     {
       "name": "Batroun",
       "url": "https://github.com/gaius-codius/omarchy-batroun-theme"
+    },
+    {
+      "name": "Batroun Noir",
+      "url": "https://github.com/gaius-codius/omarchy-batroun-noir-theme"
     },
     {
       "name": "Bauhaus",
@@ -286,12 +573,20 @@
       "url": "https://github.com/haripako/omarchy-BeachVan-theme"
     },
     {
+      "name": "Bebop",
+      "url": "https://github.com/dalejandrot/omarchy-bebop-theme"
+    },
+    {
       "name": "Beijing Night",
       "url": "https://github.com/rwanglq-ctrl/omarchy-beijing-night-theme"
     },
     {
       "name": "Beirut",
       "url": "https://github.com/gaius-codius/omarchy-beirut-theme"
+    },
+    {
+      "name": "Beirut Noir",
+      "url": "https://github.com/gaius-codius/omarchy-beirut-noir-theme"
     },
     {
       "name": "Belafonte",
@@ -302,6 +597,14 @@
       "url": "https://github.com/janooh37-hue/omarchy-bellerophon-theme"
     },
     {
+      "name": "Berlin 86",
+      "url": "https://github.com/OttoVonBummel/omarchy-berlin-86-theme"
+    },
+    {
+      "name": "Berrywool",
+      "url": "https://github.com/Agwanwyn/omarchy-berrywool-theme"
+    },
+    {
       "name": "Berserk 1997",
       "url": "https://github.com/gustavohariel/omarchy-berserk-1997-theme"
     },
@@ -310,12 +613,40 @@
       "url": "https://github.com/jjdizz1l/beta"
     },
     {
+      "name": "Bharat",
+      "url": "https://github.com/Anky209e/omarchy-bharat-theme"
+    },
+    {
+      "name": "Biblical Arc",
+      "url": "https://github.com/crueber/omarchy-biblical-arc-themes"
+    },
+    {
+      "name": "Binaural",
+      "url": "https://github.com/aromaron/omarchy-binaural-theme"
+    },
+    {
+      "name": "Birds of a Feather Lite",
+      "url": "https://github.com/techaeris/omarchy-birds-of-a-feather-lite-theme"
+    },
+    {
       "name": "Biscuit de Mar Dark",
       "url": "https://github.com/OldJobobo/omarchy-biscuit-de-mar-dark-theme"
     },
     {
+      "name": "Biskuit",
+      "url": "https://github.com/elwoodradley/omarchy-biskuit-theme"
+    },
+    {
       "name": "Bismuth",
       "url": "https://github.com/itscallssh/omarchy-bismuth-theme"
+    },
+    {
+      "name": "Bitcoin",
+      "url": "https://github.com/RuneStone0/omarchy-bitcoin-theme"
+    },
+    {
+      "name": "Bitcoin First Light",
+      "url": "https://github.com/leoreinaux/omarchy-bitcoin-first-light-theme"
     },
     {
       "name": "Black Arch",
@@ -330,6 +661,10 @@
       "url": "https://github.com/Joeykrod/omarchy-black-hole-theme"
     },
     {
+      "name": "Black Ice",
+      "url": "https://github.com/elwoodradley/omarchy-black-ice-theme"
+    },
+    {
       "name": "Black Mesa",
       "url": "https://github.com/Shiver-dev01/omarchy-black-mesa-theme"
     },
@@ -338,8 +673,16 @@
       "url": "https://github.com/HANCORE-linux/omarchy-blackmoney-theme"
     },
     {
+      "name": "Black Moss",
+      "url": "https://github.com/dankunk/omarchy-black-moss-theme"
+    },
+    {
       "name": "Black Sand",
       "url": "https://github.com/pkovzz/omarchy-black-sand-theme"
+    },
+    {
+      "name": "Blacklight",
+      "url": "https://github.com/OldJobobo/omarchy-blacklight-theme"
     },
     {
       "name": "Blackturq",
@@ -348,6 +691,10 @@
     {
       "name": "Blackwall",
       "url": "https://github.com/rlind3r/omarchy-blackwall-theme"
+    },
+    {
+      "name": "Blacula",
+      "url": "https://github.com/OldJobobo/omarchy-blacula-theme"
     },
     {
       "name": "Blade",
@@ -366,6 +713,14 @@
       "url": "https://github.com/xsmJohnnyDepp/omarchy-blade-runner-2049-theme"
     },
     {
+      "name": "Blame!",
+      "url": "https://github.com/ablanco/omarchy-blame-theme"
+    },
+    {
+      "name": "Blaquemagick",
+      "url": "https://github.com/oliverwiemers/omarchy-blaquemagick-theme"
+    },
+    {
       "name": "Bliss",
       "dead": true,
       "url": "https://github.com/mishonki3/omarchy-bliss-theme"
@@ -375,8 +730,24 @@
       "url": "https://github.com/twodogsdave/omarchy-bliss-theme"
     },
     {
+      "name": "Blizzard Orb",
+      "url": "https://github.com/oliverwiemers/omarchy-blizzard-orb-theme"
+    },
+    {
+      "name": "Blood",
+      "url": "https://github.com/bscott/omarchy-blood-theme"
+    },
+    {
       "name": "Blood and Bone",
       "url": "https://github.com/c8h10n4o2-b/omarchy-blood-and-bone-theme"
+    },
+    {
+      "name": "Blood Eclipse",
+      "url": "https://github.com/smetak13/omarchy-blood-eclipse-theme"
+    },
+    {
+      "name": "Blood Meridian",
+      "url": "https://github.com/elwoodradley/omarchy-blood-meridian-theme"
     },
     {
       "name": "Blood Moon",
@@ -388,12 +759,28 @@
       "url": "https://github.com/supremacyvx/omarchy-bloodmoon-theme"
     },
     {
+      "name": "Bloom Protocol",
+      "url": "https://github.com/OldJobobo/omarchy-bloom-protocol-theme"
+    },
+    {
       "name": "Blue Bubble",
       "url": "https://github.com/biggsjm/omarchy-blue-bubble-theme"
     },
     {
+      "name": "Blue Hour",
+      "url": "https://github.com/erikrjohansson/omarchy-blue-hour-theme"
+    },
+    {
       "name": "Blue Man On Crane",
       "url": "https://github.com/twodogsdave/omarchy-blue-man-on-crane-theme"
+    },
+    {
+      "name": "Blue Note",
+      "url": "https://github.com/elwoodradley/omarchy-blue-note-theme"
+    },
+    {
+      "name": "Blue Note Light",
+      "url": "https://github.com/elwoodradley/omarchy-blue-note-light-theme"
     },
     {
       "name": "BlueDotRB",
@@ -402,6 +789,10 @@
     {
       "name": "BlueRidge",
       "url": "https://github.com/hipsterusername/omarchy-blueridge-dark-theme"
+    },
+    {
+      "name": "BoardHydra",
+      "url": "https://github.com/MadeBySaints/omarchy-boardhydra-theme"
     },
     {
       "name": "Boca",
@@ -413,16 +804,56 @@
       "url": "https://github.com/dinxsec/omarchy-bocchi-theme"
     },
     {
+      "name": "Bondrewd",
+      "url": "https://github.com/cristian-corbalan/omarchy-bondrewd-theme"
+    },
+    {
       "name": "Books and Sunlight",
       "url": "https://github.com/Nirmal314/omarchy-books-and-sunlight-theme"
+    },
+    {
+      "name": "Boreal Prism",
+      "url": "https://github.com/OldJobobo/omarchy-boreal-prism-theme"
     },
     {
       "name": "Boring",
       "url": "https://github.com/geohot/omarchy-boring-theme"
     },
     {
+      "name": "Boxsmarchy",
+      "url": "https://github.com/mrboxs/omarchy-boxsmarchy-theme"
+    },
+    {
+      "name": "Brasil",
+      "url": "https://github.com/leoreinaux/omarchy-brasil-theme"
+    },
+    {
+      "name": "Brass Logic",
+      "url": "https://github.com/StaleUser0101/omarchy-brass-logic-theme"
+    },
+    {
+      "name": "Braun",
+      "url": "https://github.com/elwoodradley/omarchy-braun-theme"
+    },
+    {
+      "name": "Breaking Bad",
+      "url": "https://github.com/OldJobobo/omarchy-breaking-bad-theme"
+    },
+    {
+      "name": "Brick",
+      "url": "https://github.com/berrimi/omarchy-brick-theme"
+    },
+    {
+      "name": "Brick3310",
+      "url": "https://github.com/berrimi/omarchy-brick3310-theme"
+    },
+    {
       "name": "Bright Future",
       "url": "https://github.com/parker-brown-family/omarchy-bright-future-theme"
+    },
+    {
+      "name": "Broke and Quiet",
+      "url": "https://github.com/Devis99/omarchy-broke-and-quiet-theme"
     },
     {
       "name": "Brown Study",
@@ -441,12 +872,24 @@
       "url": "https://github.com/richfeather-cpu/omarchy-buddha-theme"
     },
     {
+      "name": "Bulino",
+      "url": "https://github.com/selessi-dev/omarchy-bulino-theme"
+    },
+    {
       "name": "Bulwer",
       "url": "https://github.com/mattbbia/bulwer-omarchy"
     },
     {
       "name": "Burn",
       "url": "https://github.com/stevederico/omarchy-burn-theme"
+    },
+    {
+      "name": "Byblos",
+      "url": "https://github.com/gaius-codius/omarchy-byblos-theme"
+    },
+    {
+      "name": "C B R P N K D",
+      "url": "https://github.com/OldJobobo/omarchy-c-b-r-p-n-k-d-theme"
     },
     {
       "name": "C.A.G.E.D.",
@@ -461,20 +904,52 @@
       "url": "https://github.com/ABO3OMDA/omarchy-cairo-dusk-theme"
     },
     {
+      "name": "Calvary",
+      "url": "https://github.com/GueroLoco78/omarchy-calvary-theme"
+    },
+    {
       "name": "Camille Pissarro",
       "url": "https://github.com/mattbbia/pissarro-omarchy"
+    },
+    {
+      "name": "Canopy",
+      "url": "https://github.com/obsidianbtc/omarchy-canopy-theme"
+    },
+    {
+      "name": "Carbon Black",
+      "url": "https://github.com/willspiering/omarchy-carbon-black-theme"
+    },
+    {
+      "name": "Carina",
+      "url": "https://github.com/joseruimemory/omarchy-carina-theme"
     },
     {
       "name": "Caroline Skyline",
       "url": "https://github.com/OldJobobo/omarchy-caroline-skyline-theme"
     },
     {
+      "name": "Carpe Day",
+      "url": "https://github.com/mkasberg/omarchy-carpe-day-theme"
+    },
+    {
+      "name": "Carrara Breeze",
+      "url": "https://github.com/pedrohensto/omarchy-carrara-breeze-theme"
+    },
+    {
       "name": "Carrera",
       "url": "https://github.com/AryanHamedani/omarchy-911-theme"
     },
     {
+      "name": "Cars Black",
+      "url": "https://github.com/Nikhil00437/omarchy-cars-black-theme"
+    },
+    {
       "name": "Castle On A Lake",
       "url": "https://github.com/shmall03/omarchy-castle-on-a-lake-theme"
+    },
+    {
+      "name": "Castle Sovinec",
+      "url": "https://github.com/Morganczech/omarchy-castle-sovinec-theme"
     },
     {
       "name": "Catch the Rainbow",
@@ -487,6 +962,10 @@
     {
       "name": "Cathedral of Static",
       "url": "https://github.com/leaflessbranch/omarchy-cathedral-of-static-theme"
+    },
+    {
+      "name": "Cathode",
+      "url": "https://github.com/berrimi/omarchy-cathode-theme"
     },
     {
       "name": "Catppu Mocha",
@@ -502,8 +981,29 @@
       "url": "https://github.com/mikemayuare/omarchy-catppuccin-frappe"
     },
     {
+      "name": "Catppuccin Latte",
+      "url": "https://github.com/ryanyogan/omarchy-catppuccin-latte-theme"
+    },
+    {
+      "name": "Catppuccin Latte v2",
+      "url": "https://github.com/bjarneo/omarchy-catppuccin-latte-v2-theme"
+    },
+    {
       "name": "Catppuccin Mocha",
       "url": "https://github.com/KidDogDad/omarchy-catppuccin-mocha-theme"
+    },
+    {
+      "name": "Catppuccin Mocha",
+      "url": "https://github.com/itsVoid-TV/omarchy-catppuccin-mocha-theme",
+      "slug": "catppuccin-mocha-itsvoid-tv"
+    },
+    {
+      "name": "Catppuccin Sherbet",
+      "url": "https://github.com/signaldirective/catppuccin-sherbet"
+    },
+    {
+      "name": "Catppuccin v2",
+      "url": "https://github.com/bjarneo/omarchy-catppuccin-v2-theme"
     },
     {
       "name": "Cats From The Hood",
@@ -514,16 +1014,48 @@
       "url": "https://github.com/Luquatic/omarchy-catppuccin-glass"
     },
     {
+      "name": "Cedar Mist",
+      "url": "https://github.com/aromaron/omarchy-cedar-mist-theme"
+    },
+    {
+      "name": "Celtic Scriptorium",
+      "url": "https://github.com/crueber/omarchy-celtic-scriptorium-theme"
+    },
+    {
+      "name": "Cendre",
+      "url": "https://github.com/penkin/omarchy-cendre-theme"
+    },
+    {
+      "name": "Ceres",
+      "url": "https://github.com/KigoJomo/omarchy-ceres-theme"
+    },
+    {
       "name": "CGA",
       "url": "https://github.com/tsak/omarchy-cga-theme"
+    },
+    {
+      "name": "Chandigarh",
+      "url": "https://github.com/elwoodradley/omarchy-chandigarh-theme"
     },
     {
       "name": "Chara",
       "url": "https://github.com/cmdr-chara/omarchy-chara-theme"
     },
     {
+      "name": "Chat with Work Dark",
+      "url": "https://github.com/crmne/omarchy-chat-with-work-dark-theme"
+    },
+    {
+      "name": "Chat with Work Light",
+      "url": "https://github.com/crmne/omarchy-chat-with-work-light-theme"
+    },
+    {
       "name": "Cherenkov",
       "url": "https://github.com/ianswope/omarchy-cherenkov-theme"
+    },
+    {
+      "name": "Chesterfield",
+      "url": "https://github.com/bjarneo/omarchy-chesterfield-theme"
     },
     {
       "name": "Chicane",
@@ -534,12 +1066,36 @@
       "url": "https://github.com/chezbrood/omarchy-chicane-light-theme"
     },
     {
+      "name": "Chiral",
+      "url": "https://github.com/dmitriichumakov/omarchy-chiral-theme"
+    },
+    {
+      "name": "Christian Contrast",
+      "url": "https://github.com/crueber/omarchy-christian-contrast-themes"
+    },
+    {
       "name": "Christmas",
       "url": "https://github.com/b0d3ll/omarchy-christmas-theme"
     },
     {
+      "name": "Christmas 2026",
+      "url": "https://github.com/jjanuszczak/omarchy-christmas-2026-theme"
+    },
+    {
+      "name": "Chromancer",
+      "url": "https://github.com/elwoodradley/omarchy-chromancer-theme"
+    },
+    {
       "name": "Cincinnati",
       "url": "https://github.com/jkwuc89/omarchy-cincinnati-theme"
+    },
+    {
+      "name": "Cinder Coast",
+      "url": "https://github.com/jopesh/omarchy-cinder-coast-theme"
+    },
+    {
+      "name": "Cinder Sky",
+      "url": "https://github.com/nismerf/omarchy-cinder-sky-theme"
     },
     {
       "name": "Circuit Horizon",
@@ -558,8 +1114,28 @@
       "url": "https://github.com/88srzh/omarchy-clarity-theme"
     },
     {
+      "name": "Clay Jungle",
+      "url": "https://github.com/salmun-nister/omarchy-clay-jungle-theme"
+    },
+    {
+      "name": "Clay Woods",
+      "url": "https://github.com/salmun-nister/omarchy-clay-woods-theme"
+    },
+    {
+      "name": "Clearance",
+      "url": "https://github.com/shaggyrs6-netizen/omarchy-clearance-theme"
+    },
+    {
+      "name": "Cloak of Night",
+      "url": "https://github.com/obitheway/cloak-of-night"
+    },
+    {
       "name": "CloneWars",
       "url": "https://github.com/aivm23/omarchy-clonewars-theme"
+    },
+    {
+      "name": "Cloud Atelier",
+      "url": "https://github.com/OldJobobo/omarchy-cloud-atelier-theme"
     },
     {
       "name": "Coastal Vibes",
@@ -568,6 +1144,10 @@
     {
       "name": "Coaster",
       "url": "https://github.com/londospark/omarchy-coaster-theme"
+    },
+    {
+      "name": "Cobalt Dunes",
+      "url": "https://github.com/erikrjohansson/omarchy-cobalt-dunes-theme"
     },
     {
       "name": "Cobalt Violet",
@@ -582,24 +1162,57 @@
       "url": "https://github.com/megabyte0x/omarchy-coffee-theme"
     },
     {
+      "name": "Coffee",
+      "url": "https://github.com/bjarneo/omarchy-coffee-theme",
+      "slug": "coffee-bjarneo"
+    },
+    {
+      "name": "Coffee Day",
+      "url": "https://github.com/bjarneo/omarchy-coffee-day-theme"
+    },
+    {
       "name": "Coffee Latte",
       "url": "https://github.com/megabyte0x/omarchy-coffee-latte-theme"
+    },
+    {
+      "name": "Colombian Birds",
+      "url": "https://github.com/juancamiloqhz/omarchy-colombian-birds-theme"
     },
     {
       "name": "Colored Darkness",
       "url": "https://github.com/Palccod/colored-darkness"
     },
     {
+      "name": "Colored Pencils",
+      "url": "https://github.com/Freecode100Year/omarchy-Colored-Pencils-Theme"
+    },
+    {
       "name": "Commit",
       "url": "https://github.com/c0ze/omarchy-commit-theme"
+    },
+    {
+      "name": "Construct",
+      "url": "https://github.com/joseruimemory/omarchy-construct-theme"
+    },
+    {
+      "name": "Cool Dawn",
+      "url": "https://github.com/erikrjohansson/omarchy-cool-dawn-theme"
     },
     {
       "name": "Copper Night",
       "url": "https://github.com/hembramnishant50-glitch/omarchy-coppernight-theme"
     },
     {
+      "name": "Copper Sounding",
+      "url": "https://github.com/nismerf/omarchy-copper-sounding-theme"
+    },
+    {
       "name": "Corporate",
       "url": "https://github.com/defer/omarchy-corporate-theme"
+    },
+    {
+      "name": "Cosmic",
+      "url": "https://github.com/Minihercules317/omarchy-cosmic-theme"
     },
     {
       "name": "Cosmic Cat",
@@ -610,6 +1223,22 @@
       "url": "https://github.com/wieisdebaas/omarchy-cosmic-cat-light-theme"
     },
     {
+      "name": "Cosmic Genesis",
+      "url": "https://github.com/crueber/omarchy-cosmic-genesis-theme"
+    },
+    {
+      "name": "Cosmic Hope",
+      "url": "https://github.com/parker-brown-family/omarchy-cosmic-hope-theme"
+    },
+    {
+      "name": "Cosmos",
+      "url": "https://github.com/CiceroLino/omarchy-cosmos-theme"
+    },
+    {
+      "name": "Cosmos",
+      "url": "https://github.com/tcballard/omarchy-theme-cosmos"
+    },
+    {
       "name": "Counter-Strike",
       "url": "https://github.com/AlxWolfenstein97/omarchy-counter-strike-theme"
     },
@@ -618,16 +1247,32 @@
       "url": "https://github.com/dotsilva/omarchy-covenant-theme"
     },
     {
+      "name": "Cozy Christian",
+      "url": "https://github.com/crueber/omarchy-cozy-christian-themes"
+    },
+    {
       "name": "Cozy Harbor AE86",
       "url": "https://github.com/arsh240311/omarchy-cozy-ui"
+    },
+    {
+      "name": "CPU Skeleton",
+      "url": "https://github.com/midnightslicer/omarchy-cpu-skeleton-theme"
     },
     {
       "name": "CpUnk",
       "url": "https://github.com/stannorbvb-cmd/cpunk"
     },
     {
+      "name": "Creamy Pumpkin",
+      "url": "https://github.com/larper069/omarchy-creamy-pumpkin-theme"
+    },
+    {
       "name": "Crimson",
       "url": "https://github.com/tahfizhabib/omarchy-crimson-theme"
+    },
+    {
+      "name": "Crimson",
+      "url": "https://github.com/PedroAugustoOK/omarchy-lula-theme"
     },
     {
       "name": "Crimson Gold",
@@ -636,6 +1281,14 @@
     {
       "name": "Crimson Meridian",
       "url": "https://github.com/BVisagie/omarchy-crimson-meridian-theme"
+    },
+    {
+      "name": "Crimsonwake",
+      "url": "https://github.com/Kernlux/omarchy-crimsonwake-theme"
+    },
+    {
+      "name": "Cryogenic Orchard",
+      "url": "https://github.com/leaflessbranch/omarchy-cryogenic-orchard-theme"
     },
     {
       "name": "Crème Brûlée",
@@ -658,8 +1311,24 @@
       "url": "https://github.com/erikrjohansson/omarchy-cumulus-theme"
     },
     {
+      "name": "Cupertino",
+      "url": "https://github.com/dreed47/omarchy-cupertino-theme"
+    },
+    {
+      "name": "Cyanotype",
+      "url": "https://github.com/oliverwiemers/omarchy-cyanotype-theme"
+    },
+    {
+      "name": "Cyber Ember",
+      "url": "https://github.com/berriosb/omarchy-cyber-ember-theme"
+    },
+    {
       "name": "Cyber Shadow",
       "url": "https://github.com/AlxWolfenstein97/omarchy-cyber-shadow-theme"
+    },
+    {
+      "name": "Cyber Steampunk",
+      "url": "https://github.com/vanntastic/omarchy-cyber-steampunk-theme"
     },
     {
       "name": "Cyberarchy",
@@ -668,6 +1337,10 @@
     {
       "name": "Cyberdelic",
       "url": "https://github.com/jwhall/omarchy-cyberdelic-theme"
+    },
+    {
+      "name": "Cyberdyne 20XX",
+      "url": "https://github.com/abdelkareemkobo/omarchy-cyberdyne-20xx-theme"
     },
     {
       "name": "Cyberphunk",
@@ -679,6 +1352,11 @@
       "url": "https://github.com/thatmechguy/omarchy-cyberpunk-theme"
     },
     {
+      "name": "Cyberpunk",
+      "url": "https://github.com/Adam-loy/cyberpunk",
+      "slug": "cyberpunk-adam-loy"
+    },
+    {
       "name": "Cyberpunk Cyan",
       "url": "https://github.com/Matcraft94/cyberpunk-cyan"
     },
@@ -687,8 +1365,28 @@
       "url": "https://github.com/irythill/omarchy-cyberpunk-dreams-theme"
     },
     {
+      "name": "Cyberpunk Green",
+      "url": "https://github.com/anoshii-code/omarchy-cyberpunk-green-theme"
+    },
+    {
+      "name": "Cyberpunkui",
+      "url": "https://github.com/chacechin/omarchy-cyberpunkui-theme"
+    },
+    {
       "name": "Cyberpunky",
       "url": "https://github.com/twodogsdave/omarchy-cyberpunky-theme"
+    },
+    {
+      "name": "Cyclone ODDFrame",
+      "url": "https://github.com/Kkoder-Cyclone/arch-cyclone-oddframe-theme"
+    },
+    {
+      "name": "Côte d'Opale Dark",
+      "url": "https://github.com/aurelienbottazini/omarchy-cote-d-opale-dark-theme"
+    },
+    {
+      "name": "Côte d'Opale Light",
+      "url": "https://github.com/aurelienbottazini/omarchy-cote-d-opale-light-theme"
     },
     {
       "name": "Daemon MKII",
@@ -699,8 +1397,28 @@
       "url": "https://github.com/eliasib13/omarchy-daft-punk-theme"
     },
     {
+      "name": "Dana",
+      "url": "https://github.com/byAliSina/omarchy-dana-theme"
+    },
+    {
+      "name": "Dandelion",
+      "url": "https://github.com/ruriak/omarchy-dandelion-theme"
+    },
+    {
+      "name": "Daniel Boone",
+      "url": "https://github.com/badenpiland/omarchy-daniel-boone-theme"
+    },
+    {
       "name": "Darcula",
       "url": "https://github.com/noahljungberg/omarchy-darcula-theme"
+    },
+    {
+      "name": "Darcula v2",
+      "url": "https://github.com/bjarneo/omarchy-darcula-v2-theme"
+    },
+    {
+      "name": "Dark Knight",
+      "url": "https://github.com/itsgg/omarchy-dark-knight-theme"
     },
     {
       "name": "Dark Magic",
@@ -735,6 +1453,10 @@
       "url": "https://github.com/defer/omarchy-dayfox-theme"
     },
     {
+      "name": "Dayfox v2",
+      "url": "https://github.com/bjarneo/omarchy-dayfox-v2-theme"
+    },
+    {
       "name": "Deadspace",
       "url": "https://github.com/atif-1402/omarchy-deadspace-theme"
     },
@@ -759,8 +1481,24 @@
       "url": "https://github.com/Nerses-Boghos/omarchy-deep-midnight-theme"
     },
     {
+      "name": "Deep Purple",
+      "url": "https://github.com/KoffForAll/deep-purple-omarchy-theme"
+    },
+    {
+      "name": "Deep Quiet",
+      "url": "https://github.com/parker-brown-family/omarchy-deep-quiet-theme"
+    },
+    {
+      "name": "Deep Redeye",
+      "url": "https://github.com/Kernlux/omarchy-deep-redeye-theme"
+    },
+    {
       "name": "Deep Space",
       "url": "https://github.com/promaaa/deep-space-theme"
+    },
+    {
+      "name": "Deep Woods",
+      "url": "https://github.com/xxtj1xx/omarchy-deep-woods-theme"
     },
     {
       "name": "Delete",
@@ -779,6 +1517,14 @@
       "url": "https://github.com/avis3nna/desert-twilight"
     },
     {
+      "name": "Deus Vult",
+      "url": "https://github.com/SledgeHammer1776/omarchy-deus-vult-theme"
+    },
+    {
+      "name": "Devout",
+      "url": "https://github.com/Cause-of-a-Kind/omarchy-devout-theme"
+    },
+    {
       "name": "DHV Magellan",
       "url": "https://github.com/tami1A84/omarchy-dhv-magellan-theme"
     },
@@ -787,8 +1533,25 @@
       "url": "https://github.com/twodogsdave/omarchy-diablo-dreams-theme"
     },
     {
+      "name": "Diablo Dreams",
+      "url": "https://github.com/dhh/omarchy-diablo-dreams-theme",
+      "slug": "diablo-dreams-dhh"
+    },
+    {
       "name": "Dionysus",
       "url": "https://github.com/joeyvigil/omarchy-dionysus-theme"
+    },
+    {
+      "name": "Discovery One",
+      "url": "https://github.com/Devis99/omarchy-discovery-one-theme"
+    },
+    {
+      "name": "Dispatch",
+      "url": "https://github.com/OldJobobo/omarchy-dispatch-theme"
+    },
+    {
+      "name": "Distance",
+      "url": "https://github.com/OldJobobo/omarchy-distance-theme"
     },
     {
       "name": "Dolomites",
@@ -799,6 +1562,10 @@
       "url": "https://github.com/AlxWolfenstein97/omarchy-doom-2016-theme"
     },
     {
+      "name": "Doom Emacs",
+      "url": "https://github.com/oliverwiemers/omarchy-doom-emacs-theme"
+    },
+    {
       "name": "Doom Eternal",
       "url": "https://github.com/AlxWolfenstein97/omarchy-doom-eternal-theme"
     },
@@ -807,12 +1574,20 @@
       "url": "https://github.com/HANCORE-linux/omarchy-dos-moos-theme"
     },
     {
+      "name": "Dot Matrice",
+      "url": "https://github.com/labrat-0/omarchy-dot-matrice-theme"
+    },
+    {
       "name": "dotrb",
       "url": "https://github.com/dotsilva/omarchy-dotrb-theme"
     },
     {
       "name": "Doubao Pixel",
       "url": "https://github.com/X15964623340/omarchy-doubao-pixel-theme"
+    },
+    {
+      "name": "Doubao Pixel Live",
+      "url": "https://github.com/X15964623340/omarchy-doubao-pixel-live-theme"
     },
     {
       "name": "Drac",
@@ -827,8 +1602,16 @@
       "url": "https://github.com/dracula/omarchy"
     },
     {
+      "name": "Dracula Reborn",
+      "url": "https://github.com/OldJobobo/omarchy-dracula-reborn-theme"
+    },
+    {
       "name": "Dracula Soft",
       "url": "https://github.com/unwrap-nicolas/omarchy-dracula-soft-theme"
+    },
+    {
+      "name": "Dracula v2",
+      "url": "https://github.com/bjarneo/omarchy-dracula-v2-theme"
     },
     {
       "name": "Dragon",
@@ -837,6 +1620,10 @@
     {
       "name": "Dragon Frost",
       "url": "https://github.com/Grey-007/dragon-frost"
+    },
+    {
+      "name": "Drako",
+      "url": "https://github.com/Jster80/omarchy-drako-theme"
     },
     {
       "name": "Dream Bureaucracy",
@@ -849,6 +1636,39 @@
     {
       "name": "Dreamwave",
       "url": "https://github.com/RiO7MAKK3R/omarchy-dreamwave-theme"
+    },
+    {
+      "name": "Drift",
+      "url": "https://github.com/Pieter-Uys/omarchy-drift-theme"
+    },
+    {
+      "name": "Drift",
+      "url": "https://github.com/xxtj1xx/omarchy-drift-theme",
+      "slug": "drift-xxtj1xx"
+    },
+    {
+      "name": "Dune",
+      "url": "https://github.com/OldJobobo/omarchy-dune-theme"
+    },
+    {
+      "name": "Dune - Sandstorm Lite",
+      "url": "https://github.com/techaeris/omarchy-dune-lite-theme"
+    },
+    {
+      "name": "Dune Letter",
+      "url": "https://github.com/dmitriichumakov/omarchy-dune-letter-theme"
+    },
+    {
+      "name": "Dune Messiah",
+      "url": "https://github.com/OldJobobo/omarchy-dune-messiah-theme"
+    },
+    {
+      "name": "DuneScape",
+      "url": "https://github.com/val-27/omarchy-dunescape-theme"
+    },
+    {
+      "name": "Duskberth (暮汐舷光)",
+      "url": "https://github.com/hexawulf/omarchy-duskberth-theme"
     },
     {
       "name": "Duskwire",
@@ -865,6 +1685,30 @@
     {
       "name": "Dystopia",
       "url": "https://github.com/jtreguer/omarchy-dystopia-theme"
+    },
+    {
+      "name": "E-ink",
+      "url": "https://github.com/berrimi/omarchy-e-ink-theme"
+    },
+    {
+      "name": "E-Ink RGB (Dark)",
+      "url": "https://github.com/berrimi/omarchy-eink-rgb-dark-theme"
+    },
+    {
+      "name": "Edgar Allen Poe Themes",
+      "url": "https://github.com/crueber/omarchy-poe-themes"
+    },
+    {
+      "name": "Eighties Black",
+      "url": "https://github.com/j-c-m/omarchy-eighties-black-theme"
+    },
+    {
+      "name": "Eink Night",
+      "url": "https://github.com/doodlewhale/omarchy-eink-night-theme"
+    },
+    {
+      "name": "Eink Paper",
+      "url": "https://github.com/doodlewhale/omarchy-eink-paper-theme"
     },
     {
       "name": "El jardín de las delicias (claro)",
@@ -884,6 +1728,35 @@
       "url": "https://github.com/OldJobobo/omarchy-eldritch-theme"
     },
     {
+      "name": "Eldritch",
+      "url": "https://github.com/eldritch-theme/omarchy",
+      "slug": "omarchy-eldritch-theme"
+    },
+    {
+      "name": "Electric Night",
+      "url": "https://github.com/sublimecoder/omarchy-electric-night-theme"
+    },
+    {
+      "name": "Elsewhere Alpenglow",
+      "url": "https://github.com/resemq/omarchy-elsewhere-alpenglow-theme"
+    },
+    {
+      "name": "Elsewhere Blue Hour",
+      "url": "https://github.com/resemq/omarchy-elsewhere-blue-hour-theme"
+    },
+    {
+      "name": "Elsewhere Cosmos",
+      "url": "https://github.com/resemq/omarchy-elsewhere-cosmos-theme"
+    },
+    {
+      "name": "Elsewhere Riviera",
+      "url": "https://github.com/resemq/omarchy-elsewhere-riviera-theme"
+    },
+    {
+      "name": "Elsewhere Tidewater",
+      "url": "https://github.com/resemq/omarchy-elsewhere-tidewater-theme"
+    },
+    {
       "name": "Elysian",
       "url": "https://github.com/bjarneo/omarchy-elysian-theme"
     },
@@ -894,6 +1767,14 @@
     {
       "name": "Ember Drive",
       "url": "https://github.com/jeffmtb/omarchy-ember-drive-theme"
+    },
+    {
+      "name": "Ember Dunes",
+      "url": "https://github.com/erikrjohansson/omarchy-ember-dunes-theme"
+    },
+    {
+      "name": "Ember Harbor",
+      "url": "https://github.com/ChetanThapliyal/omarchy-ember-harbor-theme"
     },
     {
       "name": "Ember Hollow",
@@ -908,20 +1789,69 @@
       "url": "https://github.com/X15964623340/omarchy-ember-night-theme"
     },
     {
+      "name": "Ember Night",
+      "url": "https://github.com/TimExcellent/omarchy-ember-night-theme",
+      "slug": "ember-night-timexcellent"
+    },
+    {
       "name": "Emberveil",
       "url": "https://github.com/amaurisd97/omarchy-emberveil-theme"
+    },
+    {
+      "name": "Emerald Case",
+      "url": "https://github.com/JorgeAntonio/omarchy-emerald-case-theme"
+    },
+    {
+      "name": "Empty Frame",
+      "url": "https://github.com/Devis99/omarchy-empty-frame-theme"
+    },
+    {
+      "name": "End of the World",
+      "url": "https://github.com/28allday/omarchy-end-of-world-theme"
     },
     {
       "name": "Enter The Matrix",
       "url": "https://github.com/tymurbogach/omarchy-enter-the-matrix-theme"
     },
     {
+      "name": "ENTERPRISE: LCARS Edition Lite",
+      "url": "https://github.com/techaeris/omarchy-enterprise-lite-theme"
+    },
+    {
+      "name": "Ephemeral",
+      "url": "https://github.com/oliverwiemers/omarchy-ephemeral-theme"
+    },
+    {
+      "name": "Ephemeris",
+      "url": "https://github.com/Tekromancy/ephemeris"
+    },
+    {
       "name": "Equinox",
       "url": "https://github.com/Binz120/equinox"
     },
     {
+      "name": "Estoicismo Axiomático",
+      "url": "https://github.com/lucasthalesmaxi-hub/omarchy-estoicismo-axiomatico-theme"
+    },
+    {
+      "name": "Ethereal Dark v2",
+      "url": "https://github.com/bjarneo/omarchy-ethereal-dark-v2-theme"
+    },
+    {
+      "name": "Ethereal Light v2",
+      "url": "https://github.com/bjarneo/omarchy-ethereal-light-v2-theme"
+    },
+    {
+      "name": "Ethereal Nebula",
+      "url": "https://github.com/bjarneo/omarchy-ethereal-nebula-theme"
+    },
+    {
       "name": "Ethiopia",
       "url": "https://github.com/Eyasuk/omarchy-ethiopia-theme"
+    },
+    {
+      "name": "Europa",
+      "url": "https://github.com/donnes/omarchy-europa-theme"
     },
     {
       "name": "Eva 01",
@@ -936,24 +1866,94 @@
       "url": "https://github.com/so1omon563/omarchy-evangelion-theme"
     },
     {
+      "name": "Evening Flight",
+      "url": "https://github.com/vincentkoc/evening-flight-theme"
+    },
+    {
       "name": "Event Horizon",
       "url": "https://github.com/OldJobobo/omarchy-event-horizon-theme"
+    },
+    {
+      "name": "event-horizon",
+      "url": "https://github.com/advocu/omarchy-event-horizon-theme",
+      "slug": "event-horizon-advocu"
     },
     {
       "name": "Everblush",
       "url": "https://github.com/Swarnim114/omarchy-everblush-theme"
     },
     {
+      "name": "Everblush",
+      "url": "https://github.com/oliverwiemers/omarchy-everblush-theme",
+      "slug": "everblush-oliverwiemers"
+    },
+    {
+      "name": "Everforest Alpine",
+      "url": "https://github.com/jopesh/omarchy-everforest-alpine-theme"
+    },
+    {
+      "name": "Everforest Alpine Snow",
+      "url": "https://github.com/jopesh/omarchy-everforest-alpine-snow-theme"
+    },
+    {
+      "name": "Everforest Light v2",
+      "url": "https://github.com/bjarneo/omarchy-everforest-light-v2-theme"
+    },
+    {
+      "name": "Everforest v2",
+      "url": "https://github.com/bjarneo/omarchy-everforest-v2-theme"
+    },
+    {
       "name": "Evergarden",
       "url": "https://github.com/celsobenedetti/omarchy-evergarden"
+    },
+    {
+      "name": "Evergreen",
+      "url": "https://github.com/bjarneo/omarchy-evergreen-theme"
+    },
+    {
+      "name": "Evergreen Dark v2",
+      "url": "https://github.com/bjarneo/omarchy-evergreen-dark-v2-theme"
+    },
+    {
+      "name": "Evergreen Light v2",
+      "url": "https://github.com/bjarneo/omarchy-evergreen-light-v2-theme"
+    },
+    {
+      "name": "Exoplanet Glass",
+      "url": "https://github.com/xxtj1xx/omarchy-exoplanet-glass-theme"
+    },
+    {
+      "name": "Eyecandy",
+      "url": "https://github.com/oliverwiemers/omarchy-eyecandy-theme"
     },
     {
       "name": "F800GS 2014",
       "url": "https://github.com/cielebak/F800GS-2014-omarchy-wallpaper"
     },
     {
+      "name": "Fable",
+      "url": "https://github.com/leoreinaux/omarchy-fable-theme"
+    },
+    {
+      "name": "Factorio",
+      "url": "https://github.com/catlee/omarchy-factorio-theme"
+    },
+    {
+      "name": "Faded Relay",
+      "url": "https://github.com/nico-m-dev/omarchy-faded-relay-theme"
+    },
+    {
       "name": "Fallen Angel",
       "url": "https://github.com/TibeDev/omarchy-fallen-angel-theme"
+    },
+    {
+      "name": "False Color",
+      "url": "https://github.com/oliverwiemers/omarchy-false-color-theme"
+    },
+    {
+      "name": "Familiar",
+      "url": "https://github.com/tcballard/omarchy-theme-familiar"
     },
     {
       "name": "Farbenlehre",
@@ -984,6 +1984,18 @@
       "url": "https://github.com/mattbbia/fire-and-shadow"
     },
     {
+      "name": "Fire Goat Dark",
+      "url": "https://github.com/bjarneo/omarchy-fire-goat-dark-theme"
+    },
+    {
+      "name": "Fire Goat Light",
+      "url": "https://github.com/bjarneo/omarchy-fire-goat-light-theme"
+    },
+    {
+      "name": "Firefly Night",
+      "url": "https://github.com/X15964623340/omarchy-firefly-night-theme"
+    },
+    {
       "name": "Fireplace",
       "url": "https://github.com/sspaeti/omarchy-fireplace-theme"
     },
@@ -1000,12 +2012,20 @@
       "url": "https://github.com/raphaeldanu/omarchy-firewatch-theme"
     },
     {
+      "name": "Firmitas Utilitas Venustas",
+      "url": "https://github.com/OldJobobo/omarchy-firmitas-utilitas-venustas-theme"
+    },
+    {
       "name": "Flat Dracula",
       "url": "https://github.com/OldJobobo/omarchy-flat-dracula-theme"
     },
     {
       "name": "Flexoki Dark",
       "url": "https://github.com/euandeas/omarchy-flexoki-dark-theme"
+    },
+    {
+      "name": "Flexoki v2",
+      "url": "https://github.com/bjarneo/omarchy-flexoki-v2-theme"
     },
     {
       "name": "Florida Man",
@@ -1024,6 +2044,14 @@
       "url": "https://github.com/BVisagie/omarchy-flyway-theme"
     },
     {
+      "name": "Focus Dark",
+      "url": "https://github.com/felipeazvedo/omarchy-focus-dark-theme"
+    },
+    {
+      "name": "Focus Light",
+      "url": "https://github.com/felipeazvedo/omarchy-focus-light-theme"
+    },
+    {
       "name": "Forbidden Fruit",
       "url": "https://github.com/elwoodradley/omarchy-forbidden-fruit-theme"
     },
@@ -1032,8 +2060,20 @@
       "url": "https://github.com/abhijeet-swami/omarchy-forest-green-theme"
     },
     {
+      "name": "Forest in the Mist",
+      "url": "https://github.com/RootArtisan/omarchy-forest-in-the-mist-theme"
+    },
+    {
       "name": "Forest Night",
       "url": "https://github.com/ForrestKnight/omarchy-forest-night-theme"
+    },
+    {
+      "name": "Fortinet",
+      "url": "https://github.com/charbelsarkis/omarchy-fortinet-theme"
+    },
+    {
+      "name": "Foundation",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-foundation-theme"
     },
     {
       "name": "Frankenstein",
@@ -1048,12 +2088,24 @@
       "url": "https://github.com/bjarneo/omarchy-frost-theme"
     },
     {
+      "name": "Frost Echo (寒星雪偶)",
+      "url": "https://github.com/hexawulf/omarchy-frost-echo"
+    },
+    {
+      "name": "Frost Lich King",
+      "url": "https://github.com/KoffForAll/frost-lich-king-omarchy-theme"
+    },
+    {
       "name": "Frostveil",
       "url": "https://github.com/amaurisd97/omarchy-frostveil-theme"
     },
     {
       "name": "Frosty",
       "url": "https://github.com/FrostWolfAI/omarchy-frosty-theme"
+    },
+    {
+      "name": "Frutiger Aero",
+      "url": "https://github.com/VECTORG99/omarchy-frutiger-aero"
     },
     {
       "name": "fsociety",
@@ -1068,6 +2120,10 @@
       "url": "https://github.com/thepixelgardener-create/omarchy-fugue-theme"
     },
     {
+      "name": "Fullmetal Alchemist",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-fullmetal-alchemist-theme"
+    },
+    {
       "name": "Futurism",
       "url": "https://github.com/bjarneo/omarchy-futurism-theme"
     },
@@ -1080,12 +2136,32 @@
       "url": "https://github.com/c0ze/omarchy-gand-theme"
     },
     {
+      "name": "Gargantua",
+      "url": "https://github.com/TXTonfly/omarchy-gargantua-theme"
+    },
+    {
+      "name": "Gehenna",
+      "url": "https://github.com/OldJobobo/omarchy-gehenna-theme"
+    },
+    {
+      "name": "Genesis Forest",
+      "url": "https://github.com/RootArtisan/omarchy-genesis-forest-theme"
+    },
+    {
+      "name": "Gerenuk",
+      "url": "https://github.com/abdirahmanaweis3115/gerenuk-omarchy-theme"
+    },
+    {
       "name": "Ghost of Tsushima",
       "url": "https://github.com/Mersad-Moghaddam/omarchy-ghost-of-tsushima-theme"
     },
     {
       "name": "Ghost Pastel",
       "url": "https://github.com/row-huh/omarchy-ghost-pastel-theme"
+    },
+    {
+      "name": "Ghosts I",
+      "url": "https://github.com/OldJobobo/omarchy-ghosts-i-theme"
     },
     {
       "name": "Ghostwire",
@@ -1096,8 +2172,33 @@
       "url": "https://github.com/twodogsdave/omarchy-giants-theme"
     },
     {
+      "name": "Giants",
+      "url": "https://github.com/dhh/omarchy-giants-theme",
+      "slug": "giants-dhh"
+    },
+    {
       "name": "Gilded",
       "url": "https://github.com/MatthewBoss96/omarchy-gilded-theme"
+    },
+    {
+      "name": "GitHub Dark v2",
+      "url": "https://github.com/bjarneo/omarchy-github-dark-v2-theme"
+    },
+    {
+      "name": "GitHub Green",
+      "url": "https://github.com/aaronsalinas318/github-green"
+    },
+    {
+      "name": "GitHub Light v2",
+      "url": "https://github.com/bjarneo/omarchy-github-light-v2-theme"
+    },
+    {
+      "name": "Gladius Supreme",
+      "url": "https://github.com/Semperius/omarchy-gladius-supreme-theme"
+    },
+    {
+      "name": "Glitchcore",
+      "url": "https://github.com/OldJobobo/omarchy-glitchcore-theme"
     },
     {
       "name": "Glory Antic",
@@ -1128,12 +2229,45 @@
       "url": "https://github.com/JeoCrypto/omarchy-golden-gate-theme"
     },
     {
+      "name": "Golden Record",
+      "url": "https://github.com/polivkadev/golden-record"
+    },
+    {
+      "name": "Goryu",
+      "url": "https://github.com/moorgv/omarchy-goryu-theme"
+    },
+    {
       "name": "Gotham City",
       "url": "https://github.com/JustArmaan/omarchy-gotham-city-theme"
     },
     {
+      "name": "Grand Theft Omarchy",
+      "url": "https://github.com/signaldirective/grand-theft-omarchy"
+    },
+    {
+      "name": "Graphene",
+      "url": "https://github.com/scabb-island/omarchy-graphene-theme"
+    },
+    {
       "name": "Graphite",
       "url": "https://github.com/nmajestic/omarchy-graphite-theme"
+    },
+    {
+      "name": "Graphite",
+      "url": "https://github.com/joseluiss2003/omarchy-graphite-theme",
+      "slug": "graphite-joseluiss2003"
+    },
+    {
+      "name": "Graphite Pine",
+      "url": "https://github.com/samirpokharel/omarchy-graphite-pine-theme"
+    },
+    {
+      "name": "Graveyard of the Pacific",
+      "url": "https://github.com/salmun-nister/omarchy-graveyard-of-the-pacific-theme"
+    },
+    {
+      "name": "Greek Literary Themes",
+      "url": "https://github.com/crueber/omarchy-greek-literary-themes"
     },
     {
       "name": "Greek Noir",
@@ -1146,6 +2280,14 @@
     {
       "name": "Green Garden",
       "url": "https://github.com/kalk-ak/omarchy-green-garden-theme"
+    },
+    {
+      "name": "Gridline",
+      "url": "https://github.com/dchristensen8/omarchy-gridline-theme"
+    },
+    {
+      "name": "Griffith Castle",
+      "url": "https://github.com/JonathanLauener/omarchy-griffith-castle-theme"
     },
     {
       "name": "Grimdark Solarized",
@@ -1168,8 +2310,16 @@
       "url": "https://github.com/Sinnohman/omarchy-gruvbox-lady-theme"
     },
     {
+      "name": "Gruvbox Light v2",
+      "url": "https://github.com/bjarneo/omarchy-gruvbox-light-v2-theme"
+    },
+    {
       "name": "Gruvbox Material",
       "url": "https://github.com/curbol/omarchy-gruvbox-material"
+    },
+    {
+      "name": "Gruvbox v2",
+      "url": "https://github.com/bjarneo/omarchy-gruvbox-v2-theme"
     },
     {
       "name": "Gruvu",
@@ -1189,12 +2339,25 @@
       "url": "https://github.com/kevinclancy0214/omarchy-gta6-theme"
     },
     {
+      "name": "GTA6",
+      "url": "https://github.com/debpalash/omarchy-gta6-theme",
+      "slug": "gta6-debpalash"
+    },
+    {
+      "name": "Guardian",
+      "url": "https://github.com/epsilonagentx/omarchy-guardian-theme"
+    },
+    {
       "name": "Guilin Night",
       "url": "https://github.com/rwanglq-ctrl/omarchy-guilin-night-theme"
     },
     {
       "name": "Habamax",
       "url": "https://github.com/alexandrjordan0/habamax-omarchy"
+    },
+    {
+      "name": "Hack the Planet",
+      "url": "https://github.com/Bekkenes/omarchy-hack-the-planet-theme"
     },
     {
       "name": "Hacker Keycode",
@@ -1209,12 +2372,28 @@
       "url": "https://github.com/ggregoro/hackerboy"
     },
     {
+      "name": "Hackers 1995",
+      "url": "https://github.com/Waffles46/omarchy-hackers-1995-theme"
+    },
+    {
       "name": "Hakkar Green",
       "url": "https://github.com/JonasAllenCodes/omarchy-hakkar-green-better-contrast-theme"
     },
     {
+      "name": "hakodate-tartan",
+      "url": "https://github.com/mokjeon/omarchy-hakodate-tartan-theme"
+    },
+    {
+      "name": "Hakr",
+      "url": "https://github.com/bjarneo/omarchy-hakr-theme"
+    },
+    {
       "name": "HALDO Phosphor",
       "url": "https://github.com/mapski/omarchy-haldo-phosphor-theme"
+    },
+    {
+      "name": "Halflight (分光予雀)",
+      "url": "https://github.com/hexawulf/omarchy-halflight-theme"
     },
     {
       "name": "Halloween",
@@ -1223,6 +2402,18 @@
     {
       "name": "Halo",
       "url": "https://github.com/itscallssh/omarchy-halo-theme"
+    },
+    {
+      "name": "Hana Nocturne",
+      "url": "https://github.com/OldJobobo/omarchy-hana-nocturne-theme"
+    },
+    {
+      "name": "Hanga",
+      "url": "https://github.com/moorgv/omarchy-hanga-theme"
+    },
+    {
+      "name": "Hannah Montana",
+      "url": "https://github.com/Agwanwyn/omarchy-hannah-montana-theme"
     },
     {
       "name": "Harbor",
@@ -1245,8 +2436,20 @@
       "url": "https://github.com/randallyash/omarchy-hearthgrove-theme"
     },
     {
+      "name": "Hearthstride (爐塔牧歌)",
+      "url": "https://github.com/hexawulf/omarchy-hearthstride-theme"
+    },
+    {
       "name": "Helios",
       "url": "https://github.com/LeblancAlex/omarchy-helios-theme"
+    },
+    {
+      "name": "Hellblazer",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-hellblazer-theme"
+    },
+    {
+      "name": "Herculon",
+      "url": "https://github.com/OldJobobo/omarchy-herculon-theme"
     },
     {
       "name": "Hermarchy",
@@ -1261,8 +2464,24 @@
       "url": "https://github.com/bryanperdana/omarchy-hermes-blue-theme"
     },
     {
+      "name": "Hermes Day",
+      "url": "https://github.com/arikisonfire/omarchy-hermes-day-theme"
+    },
+    {
+      "name": "Hermes Night",
+      "url": "https://github.com/arikisonfire/omarchy-hermes-night-theme"
+    },
+    {
       "name": "Hero",
       "url": "https://github.com/justinhhorner/omarchy-hero-theme"
+    },
+    {
+      "name": "Heroes of the Kore",
+      "url": "https://github.com/KastKore/omarchy-heroes-of-the-kore-theme"
+    },
+    {
+      "name": "Heron Pointer (鐵指望鷺)",
+      "url": "https://github.com/hexawulf/omarchy-heron-pointer-theme"
     },
     {
       "name": "HEV Suit",
@@ -1271,6 +2490,10 @@
     {
       "name": "Hex",
       "url": "https://github.com/OldJobobo/omarchy-hex-theme"
+    },
+    {
+      "name": "Hidden Current",
+      "url": "https://github.com/nismerf/omarchy-hidden-current-theme"
     },
     {
       "name": "Highland Morning",
@@ -1297,6 +2520,18 @@
       "url": "https://github.com/Binz120/holo-black"
     },
     {
+      "name": "Homebrew",
+      "url": "https://github.com/tobias-hui/omarchy-homebrew-theme"
+    },
+    {
+      "name": "Horizon v2",
+      "url": "https://github.com/bjarneo/omarchy-horizon-v2-theme"
+    },
+    {
+      "name": "Hoshimori",
+      "url": "https://github.com/K-Yamada-2002/omarchy-hoshimori-theme"
+    },
+    {
       "name": "House Special Dark",
       "url": "https://github.com/stewartjarod/omarchy-house-special-dark-theme"
     },
@@ -1307,6 +2542,46 @@
     {
       "name": "Hydra Pressure",
       "url": "https://github.com/monoooki/omarchy-hydra-pressure-theme"
+    },
+    {
+      "name": "Hyper Black",
+      "url": "https://github.com/krzemienski/omarchy-hyper-black-theme"
+    },
+    {
+      "name": "Hyper Cobalt",
+      "url": "https://github.com/krzemienski/omarchy-hyper-cobalt-theme"
+    },
+    {
+      "name": "Hyper Crimson",
+      "url": "https://github.com/krzemienski/omarchy-hyper-crimson-theme"
+    },
+    {
+      "name": "Hyper Ember",
+      "url": "https://github.com/krzemienski/omarchy-hyper-ember-theme"
+    },
+    {
+      "name": "Hyper Gold",
+      "url": "https://github.com/krzemienski/omarchy-hyper-gold-theme"
+    },
+    {
+      "name": "Hyper Ice",
+      "url": "https://github.com/krzemienski/omarchy-hyper-ice-theme"
+    },
+    {
+      "name": "Hyper Lagoon",
+      "url": "https://github.com/krzemienski/omarchy-hyper-lagoon-theme"
+    },
+    {
+      "name": "Hyper Mono",
+      "url": "https://github.com/krzemienski/omarchy-hyper-mono-theme"
+    },
+    {
+      "name": "Hyper Phosphor",
+      "url": "https://github.com/krzemienski/omarchy-hyper-phosphor-theme"
+    },
+    {
+      "name": "Hyper Violet",
+      "url": "https://github.com/krzemienski/omarchy-hyper-violet-theme"
     },
     {
       "name": "HyprBlue",
@@ -1323,6 +2598,10 @@
     {
       "name": "IBM ANSI",
       "url": "https://github.com/keylimesoda/omarchy-ibm-ansi"
+    },
+    {
+      "name": "idrinkcoffee",
+      "url": "https://github.com/pranavchavda/omarchy-idrinkcoffee-theme"
     },
     {
       "name": "Infernium",
@@ -1349,8 +2628,24 @@
       "url": "https://github.com/HANCORE-linux/omarchy-inkypinky-theme"
     },
     {
+      "name": "Instant Campaign",
+      "url": "https://github.com/Cloud-First-Consulting/omarchy-instant-campaign-theme"
+    },
+    {
+      "name": "Interstellar",
+      "url": "https://github.com/aromaron/omarchy-interstellar-theme"
+    },
+    {
+      "name": "Iris",
+      "url": "https://github.com/dmitriichumakov/omarchy-iris-theme"
+    },
+    {
       "name": "Iron Man",
       "url": "https://github.com/Benadict-Git/omarchy-iron-man-theme"
+    },
+    {
+      "name": "Issue Zero",
+      "url": "https://github.com/Devis99/omarchy-issue-zero-theme"
     },
     {
       "name": "Itachi",
@@ -1365,6 +2660,14 @@
       "url": "https://github.com/rafalyovson/omarchy-jade-crane-light-theme"
     },
     {
+      "name": "Jade Encore (空凳候場)",
+      "url": "https://github.com/hexawulf/omarchy-jade-encore-theme"
+    },
+    {
+      "name": "Jan Cyberpunk",
+      "url": "https://github.com/oliverwiemers/omarchy-jan-cyberpunk-theme"
+    },
+    {
       "name": "Japan Autumn",
       "url": "https://github.com/fsrodrig/omarchy-japan-autumn-theme"
     },
@@ -1373,12 +2676,60 @@
       "url": "https://github.com/devgtv/omarchy-japan-night-theme"
     },
     {
+      "name": "Japan Night Hirosaki Yukiakari",
+      "url": "https://github.com/devgtv/omarchy-japan-night-hirosaki-yukiakari-theme"
+    },
+    {
+      "name": "Japan Night Kamakura Shiosai",
+      "url": "https://github.com/devgtv/omarchy-japan-night-kamakura-shiosai-theme"
+    },
+    {
+      "name": "Japan Night Kyoto Andon",
+      "url": "https://github.com/devgtv/omarchy-japan-night-kyoto-andon-theme"
+    },
+    {
+      "name": "Joan of Arc",
+      "url": "https://github.com/elwoodradley/omarchy-joan-of-arc-theme"
+    },
+    {
+      "name": "Josef",
+      "url": "https://github.com/elwoodradley/omarchy-josef-theme"
+    },
+    {
+      "name": "Jovian Moons",
+      "url": "https://github.com/advocu/omarchy-jovian-moons-theme"
+    },
+    {
       "name": "Jungle",
       "url": "https://github.com/chrisduvillard/omarchy-jungle-theme"
     },
     {
+      "name": "jupiter",
+      "url": "https://github.com/advocu/omarchy-jupiter-theme"
+    },
+    {
       "name": "K.I.T.T",
       "url": "https://github.com/moerdowo/omarchy-kitt-theme"
+    },
+    {
+      "name": "Kaiju",
+      "url": "https://github.com/bjarneo/omarchy-kaiju-theme"
+    },
+    {
+      "name": "Kanagawa Dragon",
+      "url": "https://github.com/bjarneo/omarchy-kanagawa-dragon-theme"
+    },
+    {
+      "name": "Kanagawa Dragon v2",
+      "url": "https://github.com/bjarneo/omarchy-kanagawa-dragon-v2-theme"
+    },
+    {
+      "name": "Kanagawa Lotus",
+      "url": "https://github.com/bjarneo/omarchy-kanagawa-lotus-theme"
+    },
+    {
+      "name": "Kanagawa Lotus v2",
+      "url": "https://github.com/bjarneo/omarchy-kanagawa-lotus-v2-theme"
     },
     {
       "name": "Kansō",
@@ -1405,6 +2756,14 @@
       "url": "https://github.com/huyhuyhuy8s/omarchy-kda-firestarter-theme"
     },
     {
+      "name": "Keeper",
+      "url": "https://github.com/itscallssh/omarchy-keeper-theme"
+    },
+    {
+      "name": "Kelmscott",
+      "url": "https://github.com/simoz/omarchy-kelmscott-theme"
+    },
+    {
       "name": "Kelp",
       "url": "https://github.com/J-V-Studios/omarchy-kelp-theme"
     },
@@ -1413,20 +2772,57 @@
       "url": "https://github.com/AlxWolfenstein97/omarchy-killer-instinct-theme"
     },
     {
+      "name": "Killer Klownz",
+      "url": "https://github.com/OldJobobo/omarchy-killer-klownz-theme"
+    },
+    {
       "name": "Kimiko",
       "url": "https://github.com/krymzonn/omarchy-kimiko-theme"
+    },
+    {
+      "name": "Kings",
+      "url": "https://github.com/OldJobobo/omarchy-kings-theme"
     },
     {
       "name": "Kintsugi",
       "url": "https://github.com/elwoodradley/omarchy-kintsugi-theme"
     },
     {
+      "name": "Kintsugi",
+      "url": "https://github.com/Devis99/omarchy-kintsugi-theme",
+      "slug": "kintsugi-devis99"
+    },
+    {
+      "name": "Kiri-kage 霧影の番兵 (Kirikage no Banpei)",
+      "url": "https://github.com/hexawulf/omarchy-kiri-kage-theme"
+    },
+    {
       "name": "Kirisame",
       "url": "https://github.com/othavi0/omarchy-kirisame-theme"
     },
     {
+      "name": "Kitsune Ronin",
+      "url": "https://github.com/fluffy29/omarchy-kitsune-ronin-theme"
+    },
+    {
+      "name": "Kobe Harbor",
+      "url": "https://github.com/usutani/omarchy-kobe-harbor-theme"
+    },
+    {
       "name": "Koda",
       "url": "https://github.com/celsobenedetti/omarchy-koda"
+    },
+    {
+      "name": "Koi Pond",
+      "url": "https://github.com/ricardopera/omarchy-koi-pond-theme"
+    },
+    {
+      "name": "Koi Pond Dracula",
+      "url": "https://github.com/nuhrds01-cmd/omarchy-koi-pond-dracula-theme"
+    },
+    {
+      "name": "Kokaku",
+      "url": "https://github.com/dalejandrot/omarchy-kokaku-theme"
     },
     {
       "name": "Kokirish",
@@ -1453,6 +2849,10 @@
       "url": "https://github.com/twodogsdave/KTM-390-Enduro-R"
     },
     {
+      "name": "Kumonari",
+      "url": "https://github.com/sterre-g/omarchy-kumonari-theme"
+    },
+    {
       "name": "Kupola",
       "url": "https://github.com/Anhelm01/omarchy-kupola-theme"
     },
@@ -1465,8 +2865,24 @@
       "url": "https://github.com/borgox/omarchy-kurumi-theme"
     },
     {
+      "name": "Kyberkat",
+      "url": "https://github.com/Kernlux/omarchy-kyberkat-theme"
+    },
+    {
+      "name": "Kyoto",
+      "url": "https://github.com/elwoodradley/omarchy-kyoto-theme"
+    },
+    {
       "name": "Kyuubi",
       "url": "https://github.com/L0nE-F0x/omarchy-kyuubi-theme"
+    },
+    {
+      "name": "La Maison Light",
+      "url": "https://github.com/Dadalapaprika/omarchy-la-maison-light-theme"
+    },
+    {
+      "name": "La Maison Night",
+      "url": "https://github.com/Dadalapaprika/omarchy-la-maison-night-theme"
     },
     {
       "name": "Labra",
@@ -1489,8 +2905,21 @@
       "url": "https://github.com/thisisgm/omarchy-lamplight-theme"
     },
     {
+      "name": "Lanai",
+      "url": "https://github.com/simoz/omarchy-lanai-theme"
+    },
+    {
+      "name": "Lantern Deep",
+      "url": "https://github.com/nismerf/omarchy-lantern-deep-theme"
+    },
+    {
       "name": "Lanterns",
       "url": "https://github.com/jwhall/omarchy-lanterns-theme"
+    },
+    {
+      "name": "Lanterns",
+      "url": "https://github.com/Devis99/omarchy-lanterns-theme",
+      "slug": "lanterns-devis99"
     },
     {
       "name": "Las Meninas",
@@ -1501,12 +2930,24 @@
       "url": "https://github.com/carloschida/omarchy-las-meninas-light-theme"
     },
     {
+      "name": "Last Call",
+      "url": "https://github.com/OldJobobo/omarchy-last-call-theme"
+    },
+    {
       "name": "Last Horizon",
       "url": "https://github.com/HANCORE-linux/omarchy-lasthorizon-theme"
     },
     {
       "name": "Last of Us",
       "url": "https://github.com/Johnnycarriere215/omarchy-last-of-us-theme"
+    },
+    {
+      "name": "Last signal",
+      "url": "https://github.com/dstankovd/omarchy-last-signal-theme"
+    },
+    {
+      "name": "Last Stop",
+      "url": "https://github.com/OldJobobo/omarchy-last-stop-theme"
     },
     {
       "name": "Latch",
@@ -1529,21 +2970,69 @@
       "url": "https://github.com/LioHeimberg/omarchy-lcars-theme"
     },
     {
+      "name": "Leenium",
+      "url": "https://github.com/drunkleen/omarchy-leenium-theme"
+    },
+    {
+      "name": "Legible",
+      "url": "https://github.com/berrimi/omarchy-legible-theme"
+    },
+    {
+      "name": "Less but Better",
+      "url": "https://github.com/joseruimemory/omarchy-less-but-better-theme"
+    },
+    {
+      "name": "Let's Omarchy",
+      "url": "https://github.com/elwoodradley/omarchy-lets-omarchy-theme"
+    },
+    {
       "name": "Leybound",
       "dead": true,
       "url": "https://github.com/diangogav/omarchy-leybound-theme"
+    },
+    {
+      "name": "Lich King",
+      "url": "https://github.com/KoffForAll/lich-king-omarchy-theme"
+    },
+    {
+      "name": "Lichen",
+      "url": "https://github.com/berrimi/omarchy-lichen-theme"
+    },
+    {
+      "name": "Lichen pixel",
+      "url": "https://github.com/berrimi/omarchy-lichen-pixel-theme"
+    },
+    {
+      "name": "Liftoff",
+      "url": "https://github.com/tcballard/omarchy-theme-liftoff"
     },
     {
       "name": "Liftoff Light",
       "url": "https://github.com/Fail-Safe/omarchy-liftoff-light-theme"
     },
     {
+      "name": "Light Owl v2",
+      "url": "https://github.com/bjarneo/omarchy-light-owl-v2-theme"
+    },
+    {
       "name": "Lilly",
       "url": "https://github.com/JJDizz1L/lilly"
     },
     {
+      "name": "Linuxing Max",
+      "url": "https://github.com/l1secx/linuxing-max"
+    },
+    {
       "name": "Liquid Glass",
       "url": "https://github.com/quadraticFormula123/liquid-glass-omarchy-theme"
+    },
+    {
+      "name": "Liquid Glass",
+      "url": "https://github.com/FarzadHayat/omarchy-liquid-glass-theme"
+    },
+    {
+      "name": "Lisbon Sapphire",
+      "url": "https://github.com/MrJazzMan/omarchy-lisbon-sapphire-theme"
     },
     {
       "name": "Liverpool",
@@ -1554,8 +3043,24 @@
       "url": "https://github.com/leaflessbranch/omarchy-living-ink-theme"
     },
     {
+      "name": "Loftmas",
+      "url": "https://github.com/Devis99/omarchy-loftmas-theme"
+    },
+    {
       "name": "Lone Snow",
       "url": "https://github.com/MahderK/omarchy-lone-snow-theme"
+    },
+    {
+      "name": "Lone-Thinkerer",
+      "url": "https://github.com/Alonsergar/omarchy-lone-tinkerer-theme"
+    },
+    {
+      "name": "Lotus Standby (荷燈待歸)",
+      "url": "https://github.com/hexawulf/omarchy-lotus-standby-theme"
+    },
+    {
+      "name": "Lovelace",
+      "url": "https://github.com/oliverwiemers/omarchy-lovelace-theme"
     },
     {
       "name": "Lowlight",
@@ -1570,6 +3075,10 @@
       "url": "https://github.com/OldJobobo/omarchy-lumon-theme"
     },
     {
+      "name": "Luna Bliss",
+      "url": "https://github.com/Matt1656/omarchy-luna-bliss-theme"
+    },
+    {
       "name": "Luna XP",
       "url": "https://github.com/kyryl-bogach/omarchy-luna-xp-theme"
     },
@@ -1580,6 +3089,26 @@
     {
       "name": "Lunar Graphite (NieR:Automata)",
       "url": "https://github.com/DR0P-database/omarchy-lunar-graphite-theme"
+    },
+    {
+      "name": "Lunar Ultrawide",
+      "url": "https://github.com/daveplatt71/omarchy-lunar-ultrawide-theme"
+    },
+    {
+      "name": "Lupine v2",
+      "url": "https://github.com/bjarneo/omarchy-lupine-v2-theme"
+    },
+    {
+      "name": "Lógos",
+      "url": "https://github.com/gabrielfranh/omarchy-logos-theme"
+    },
+    {
+      "name": "Mac OS 8 Platinum",
+      "url": "https://github.com/dosephjowney/omarchy-mac-os-8-theme"
+    },
+    {
+      "name": "Mac OS 8 Platinum Dark",
+      "url": "https://github.com/dosephjowney/omarchy-mac-os-8-dark-theme"
     },
     {
       "name": "Mac Transparent",
@@ -1598,8 +3127,48 @@
       "url": "https://github.com/Assem130/omarchy-macos-tahoe-light-theme"
     },
     {
+      "name": "MaDev",
+      "url": "https://github.com/manga-pannel-130/omarchy-madev-theme"
+    },
+    {
+      "name": "Maine Autumn",
+      "url": "https://github.com/lutzlstein/omarchy-maine-autumn-theme"
+    },
+    {
+      "name": "Maine Autumn Dark",
+      "url": "https://github.com/lutzlstein/omarchy-maine-autumn-dark-theme"
+    },
+    {
+      "name": "Maine Autumn Sunset",
+      "url": "https://github.com/lutzlstein/omarchy-maine-autumn-sunset-theme"
+    },
+    {
+      "name": "Maine Expressionist",
+      "url": "https://github.com/lutzlstein/omarchy-maine-summer-dark-theme"
+    },
+    {
+      "name": "Malinoois",
+      "url": "https://github.com/Viper1d/omarchy-malinoois-theme"
+    },
+    {
+      "name": "Manchester United",
+      "url": "https://github.com/anujraja/omarchy-manchester-united-theme"
+    },
+    {
       "name": "Manga",
       "url": "https://github.com/atif-1402/omarchy-manga-theme"
+    },
+    {
+      "name": "Manga Panel",
+      "url": "https://github.com/Foxems/omarchy-manga-panel-theme"
+    },
+    {
+      "name": "Manguebeat",
+      "url": "https://github.com/leoreinaux/omarchy-manguebeat-theme"
+    },
+    {
+      "name": "Manta",
+      "url": "https://github.com/oliverwiemers/omarchy-manta-theme"
     },
     {
       "name": "Maplemarchy",
@@ -1614,8 +3183,42 @@
       "url": "https://github.com/steve-lohmeyer/omarchy-mars-theme"
     },
     {
+      "name": "mars",
+      "url": "https://github.com/advocu/omarchy-mars-theme",
+      "slug": "mars-advocu"
+    },
+    {
+      "name": "Martian Moons",
+      "url": "https://github.com/advocu/omarchy-martian-moons-theme"
+    },
+    {
+      "name": "Matcha",
+      "url": "https://github.com/dmitriichumakov/omarchy-matcha-theme"
+    },
+    {
+      "name": "Material Lighter v2",
+      "url": "https://github.com/bjarneo/omarchy-material-lighter-v2-theme"
+    },
+    {
+      "name": "Material Ocean v2",
+      "url": "https://github.com/bjarneo/omarchy-material-ocean-v2-theme"
+    },
+    {
       "name": "Matrix",
       "url": "https://github.com/BVisagie/omarchy-matrix-theme"
+    },
+    {
+      "name": "Matrix",
+      "url": "https://github.com/bjarneo/omarchy-matrix-theme",
+      "slug": "matrix-bjarneo"
+    },
+    {
+      "name": "Matrix Rain",
+      "url": "https://github.com/DjSurfsand/omarchy-matrix-rain-theme"
+    },
+    {
+      "name": "Matrix Trilogy",
+      "url": "https://github.com/toolcallsdev/omarchy-matrix-trilogy-theme"
     },
     {
       "name": "Mecha Green",
@@ -1626,8 +3229,28 @@
       "url": "https://github.com/sazardev/omarchy-mecha-green-light-theme"
     },
     {
+      "name": "Mechanical",
+      "url": "https://github.com/oliverwiemers/omarchy-mechanical-theme"
+    },
+    {
       "name": "Mechanoonna",
       "url": "https://github.com/HANCORE-linux/omarchy-mechanoonna-theme"
+    },
+    {
+      "name": "Medieval Exploration",
+      "url": "https://github.com/crueber/omarchy-medieval-exploration-theme"
+    },
+    {
+      "name": "Medieval Paintings",
+      "url": "https://github.com/crueber/omarchy-medieval-paintings-theme"
+    },
+    {
+      "name": "Medusa",
+      "url": "https://github.com/bjarneo/omarchy-medusa-theme"
+    },
+    {
+      "name": "Mega Dev",
+      "url": "https://github.com/RafalWojciechRolsky/omarchy-mega-dev-theme"
     },
     {
       "name": "Megaton",
@@ -1646,12 +3269,28 @@
       "url": "https://github.com/hipsterusername/omarchy-memento-mori-theme"
     },
     {
+      "name": "Memphis",
+      "url": "https://github.com/elwoodradley/omarchy-memphis-theme"
+    },
+    {
+      "name": "Mercedes Vice",
+      "url": "https://github.com/BonEvil/omarchy-mercedes-vice-theme"
+    },
+    {
+      "name": "Mercury",
+      "url": "https://github.com/advocu/omarchy-mercury-theme"
+    },
+    {
       "name": "Metal Garurumon",
       "url": "https://github.com/iamtiagomadeira/omarchy-metal-garurumon-theme"
     },
     {
       "name": "Metal Gear Rising",
       "url": "https://github.com/AlxWolfenstein97/omarchy-metal-gear-rising-theme"
+    },
+    {
+      "name": "Metropolis Christmas",
+      "url": "https://github.com/jjanuszczak/omarchy-metropolis-christmas-theme"
     },
     {
       "name": "Miami Wind",
@@ -1666,12 +3305,26 @@
       "url": "https://github.com/LioHeimberg/omarchy-middle-earth-theme"
     },
     {
+      "name": "Middle Earth",
+      "url": "https://github.com/crueber/omarchy-middle-earth-theme",
+      "slug": "middle-earth-crueber"
+    },
+    {
       "name": "Middle Earth (Complete Suite)",
       "url": "https://github.com/techaeris/omarchy-theme-middle-earth"
     },
     {
+      "name": "Middle-earth",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-middle-earth-theme",
+      "slug": "middle-earth-carmosilva-vinicius"
+    },
+    {
       "name": "Midnight",
       "url": "https://github.com/JaxonWright/omarchy-midnight-theme"
+    },
+    {
+      "name": "Midnight Warrior",
+      "url": "https://github.com/StaleUser0101/omarchy-midnight-warrior-theme"
     },
     {
       "name": "Miles Morales",
@@ -1686,12 +3339,37 @@
       "url": "https://github.com/mosestyrone616/omarchy-minecraft-theme"
     },
     {
+      "name": "Minecraft",
+      "url": "https://github.com/bjarneo/omarchy-minecraft-theme",
+      "slug": "minecraft-bjarneo"
+    },
+    {
+      "name": "Mingus",
+      "url": "https://github.com/elwoodradley/omarchy-mingus-theme"
+    },
+    {
       "name": "Mini JCW",
       "url": "https://github.com/davydotcom/omarchy-mini-jcw-theme"
     },
     {
       "name": "Minimalist",
       "url": "https://github.com/athoulmuwafiq/omarchy-minimalist-theme"
+    },
+    {
+      "name": "Miskatonic",
+      "url": "https://github.com/signaldirective/Miskatonic"
+    },
+    {
+      "name": "Mistborn",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-mistborn-theme"
+    },
+    {
+      "name": "Miyabi",
+      "url": "https://github.com/Giposfila/omarchy-miyabi-theme"
+    },
+    {
+      "name": "Mochen (墨塵獨行)",
+      "url": "https://github.com/hexawulf/omarchy-mochen-theme"
     },
     {
       "name": "Modern Dragon",
@@ -1706,8 +3384,17 @@
       "url": "https://github.com/codingquark/omarchy-modus-vivendi-theme"
     },
     {
+      "name": "Molten",
+      "url": "https://github.com/xxtj1xx/omarchy-molten-theme"
+    },
+    {
       "name": "Monarchy",
       "url": "https://github.com/MistaMyke/omarchy-monarchy-theme"
+    },
+    {
+      "name": "Monarchy",
+      "url": "https://github.com/Tavaressan/omarchy-monarchy-theme",
+      "slug": "monarchy-tavaressan"
     },
     {
       "name": "Mondrian",
@@ -1734,6 +3421,10 @@
       "url": "https://github.com/jaapie/omarchy-monokai-gradient-light-theme"
     },
     {
+      "name": "Monokai v2",
+      "url": "https://github.com/bjarneo/omarchy-monokai-v2-theme"
+    },
+    {
       "name": "Monolith",
       "url": "https://github.com/OldJobobo/omarchy-monolith-theme"
     },
@@ -1746,8 +3437,36 @@
       "url": "https://github.com/JJDizz1L/moon-orbit"
     },
     {
+      "name": "Moonbase Alpha",
+      "url": "https://github.com/echoes1971/omarchy-moonbase-alpha-theme"
+    },
+    {
+      "name": "Moonfang",
+      "url": "https://github.com/OldJobobo/omarchy-moonfang-theme"
+    },
+    {
       "name": "Moonfly",
       "url": "https://github.com/saiddis/omarchy-moonfly-theme"
+    },
+    {
+      "name": "Moonwood",
+      "url": "https://github.com/ronin1501/omarchy-moonwood-theme"
+    },
+    {
+      "name": "Mortal Kombat",
+      "url": "https://github.com/Allthomaz/omarchy-mortal-kombat-theme"
+    },
+    {
+      "name": "Mosaic Dusk",
+      "url": "https://github.com/naolselemon/omarchy-mosaic-dusk-theme"
+    },
+    {
+      "name": "Moss Gate",
+      "url": "https://github.com/dmitriichumakov/omarchy-moss-gate-theme"
+    },
+    {
+      "name": "Moss Hollow",
+      "url": "https://github.com/OldJobobo/omarchy-moss-hollow-theme"
     },
     {
       "name": "Motion Blur",
@@ -1758,8 +3477,24 @@
       "url": "https://github.com/rondilley/omarchy-motivator-theme"
     },
     {
+      "name": "Mount Rushmore Of Wrestling",
+      "url": "https://github.com/Amos-Huckleberry/omarchy-mount-rushmore-of-wrestling-theme"
+    },
+    {
+      "name": "Mountain Dew",
+      "url": "https://github.com/OldJobobo/omarchy-mountain-dew-theme"
+    },
+    {
+      "name": "Mountainscape",
+      "url": "https://github.com/0x4A756E65/omarchy-mountainscape-theme"
+    },
+    {
       "name": "Multi-Million",
       "url": "https://github.com/jeremydixon22/omarchy-multi-million-theme"
+    },
+    {
+      "name": "Mumen (無面)",
+      "url": "https://github.com/hexawulf/omarchy-mumen-theme"
     },
     {
       "name": "Munch Solen Dark",
@@ -1768,6 +3503,14 @@
     {
       "name": "Munch Solen Light",
       "url": "https://github.com/mscurtescu/omarchy-munch-solen-light-theme"
+    },
+    {
+      "name": "Murasaki",
+      "url": "https://github.com/D4RK0N3dev/omarchy-murasaki-theme"
+    },
+    {
+      "name": "Murderbot",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-murderbot-theme"
     },
     {
       "name": "MUTHUR",
@@ -1790,6 +3533,22 @@
       "url": "https://github.com/trevritchie/omarchy-nancy-grace-roman-theme"
     },
     {
+      "name": "Nanjing Night",
+      "url": "https://github.com/shelbybark/omarchy-nanjing-night-theme"
+    },
+    {
+      "name": "Nanjing Wall",
+      "url": "https://github.com/shelbybark/omarchy-nanjing-wall-theme"
+    },
+    {
+      "name": "Narnia",
+      "url": "https://github.com/bjarneo/omarchy-narnia-theme"
+    },
+    {
+      "name": "Naruto",
+      "url": "https://github.com/Mateo2015/omarchy-naruto-theme"
+    },
+    {
       "name": "Nature Dark",
       "url": "https://github.com/JafarShamzsi/omarchy-nature-dark-theme"
     },
@@ -1808,6 +3567,14 @@
     {
       "name": "Neo Sploosh",
       "url": "https://github.com/monoooki/omarchy-neo-sploosh-theme"
+    },
+    {
+      "name": "Neo Tokyo",
+      "url": "https://github.com/lucasthalesmaxi-hub/omarchy-neo-tokyo-theme"
+    },
+    {
+      "name": "Neon",
+      "url": "https://github.com/leoreinaux/omarchy-neon-theme"
     },
     {
       "name": "Neon Crossing",
@@ -1830,6 +3597,18 @@
       "url": "https://github.com/egulay/neon-foundry"
     },
     {
+      "name": "Neon Noir",
+      "url": "https://github.com/onelegdave/omarchy-neon-noir-theme"
+    },
+    {
+      "name": "Neon Ronin",
+      "url": "https://github.com/kradih/omarchy-neon-ronin"
+    },
+    {
+      "name": "Neon Samurai",
+      "url": "https://github.com/HANCORE-linux/omarchy-neon-samurai-theme"
+    },
+    {
       "name": "Neonite",
       "dead": true,
       "url": "https://github.com/tahfizhabib/omarchy-neonite-theme"
@@ -1837,6 +3616,10 @@
     {
       "name": "Neonstreet",
       "url": "https://github.com/atif-1402/omarchy-neonstreet-theme"
+    },
+    {
+      "name": "Neovarch Glass",
+      "url": "https://github.com/Maftuuh1922/omarchy-neovarch-glass-theme"
     },
     {
       "name": "Neovoid",
@@ -1851,12 +3634,48 @@
       "url": "https://github.com/davydotcom/omarchy-neptune-blue-theme"
     },
     {
+      "name": "Neptunian Moons Original",
+      "url": "https://github.com/advocu/omarchy-neptunian-moons-original-theme"
+    },
+    {
       "name": "NES",
       "url": "https://github.com/bjarneo/omarchy-nes-theme"
     },
     {
       "name": "Neural Noir",
       "url": "https://github.com/Prof-bilal/omarchy-neural-noir"
+    },
+    {
+      "name": "Neuromancer",
+      "url": "https://github.com/OldJobobo/omarchy-neuromancer-theme"
+    },
+    {
+      "name": "New Plains",
+      "url": "https://github.com/dsskaggs-ai/omarchy-new-plains-theme"
+    },
+    {
+      "name": "Newfoundland",
+      "url": "https://github.com/jondread/omarchy-newfoundland-theme"
+    },
+    {
+      "name": "Nexora",
+      "url": "https://github.com/leoreinaux/omarchy-nexora-theme"
+    },
+    {
+      "name": "NGR-Space",
+      "url": "https://github.com/GittyIO/omarchy-roman-theme"
+    },
+    {
+      "name": "Nigeria",
+      "url": "https://github.com/eludif/omarchy-nigeria-theme"
+    },
+    {
+      "name": "Night Bloom",
+      "url": "https://github.com/xxtj1xx/omarchy-night-bloom-theme"
+    },
+    {
+      "name": "Night Broth (麵暖鐵心)",
+      "url": "https://github.com/hexawulf/omarchy-night-broth-theme"
     },
     {
       "name": "Night Cat",
@@ -1867,12 +3686,36 @@
       "url": "https://github.com/spacerodent/night-city"
     },
     {
+      "name": "Night Garden",
+      "url": "https://github.com/Devis99/omarchy-night-garden-theme"
+    },
+    {
       "name": "Night Owl",
       "url": "https://github.com/janhesters/omarchy-night-owl-theme"
     },
     {
+      "name": "Night Owl v2",
+      "url": "https://github.com/bjarneo/omarchy-night-owl-v2-theme"
+    },
+    {
+      "name": "Night Watch",
+      "url": "https://github.com/onelegdave/omarchy-night-watch-theme"
+    },
+    {
+      "name": "Nightfox",
+      "url": "https://github.com/Iredz/omarchy-nightfox-theme"
+    },
+    {
       "name": "Nightwire",
       "url": "https://github.com/MayberryDT/omarchy-nightwire-theme"
+    },
+    {
+      "name": "NIN",
+      "url": "https://github.com/anderskavcic/omarchy-nin-theme"
+    },
+    {
+      "name": "Nisse",
+      "url": "https://github.com/bjarneo/omarchy-nisse-theme"
     },
     {
       "name": "No Man's Sky",
@@ -1883,8 +3726,16 @@
       "url": "https://github.com/AlxWolfenstein97/omarchy-noctalia-theme"
     },
     {
+      "name": "Noctiluca",
+      "url": "https://github.com/xxtj1xx/omarchy-noctiluca-theme"
+    },
+    {
       "name": "Noctua",
       "url": "https://github.com/othavi0/omarchy-noctua-theme"
+    },
+    {
+      "name": "Nocturne",
+      "url": "https://github.com/adas-codes/omarchy-nocturne-theme"
     },
     {
       "name": "Nocturne Of Steel And Glass",
@@ -1899,12 +3750,36 @@
       "url": "https://github.com/tahadx/omarchy-noir-dawn-theme"
     },
     {
+      "name": "Noir Light",
+      "url": "https://github.com/seppe08/omarchy-noir-light-theme"
+    },
+    {
+      "name": "Noire",
+      "url": "https://github.com/OldJobobo/omarchy-noire-theme"
+    },
+    {
+      "name": "Nord v2",
+      "url": "https://github.com/bjarneo/omarchy-nord-v2-theme"
+    },
+    {
       "name": "Nordic Nightfall",
       "url": "https://github.com/Z1Z0R/omarchy-nordic-nightfall-theme"
     },
     {
+      "name": "Nordic Twilight",
+      "url": "https://github.com/Bekkenes/omarchy-nordic-twilight-theme"
+    },
+    {
+      "name": "Nordr",
+      "url": "https://github.com/bjarneo/omarchy-nordr-theme"
+    },
+    {
       "name": "Norwegian Wood Sunrise",
       "url": "https://github.com/ArveLomsland/norwegian-wood-sunrise"
+    },
+    {
+      "name": "Nosferatu",
+      "url": "https://github.com/oliverwiemers/omarchy-nosferatu-theme"
     },
     {
       "name": "Nothing",
@@ -1967,6 +3842,10 @@
       "url": "https://github.com/joaofelipegalvao/omarchy-oasis"
     },
     {
+      "name": "OBLR",
+      "url": "https://github.com/oguzaybilir/omarchy-oblr-theme"
+    },
+    {
       "name": "Obsidian Moss",
       "url": "https://github.com/Anik-tB/omarchy-obsidian-moss-theme"
     },
@@ -1975,24 +3854,69 @@
       "url": "https://github.com/ramaanindyaa/omarchy-obsidian-veil-theme"
     },
     {
+      "name": "Occultation",
+      "url": "https://github.com/OldJobobo/omarchy-occultation-theme"
+    },
+    {
+      "name": "Ocean Endormi",
+      "url": "https://github.com/Devis99/omarchy-ocean-endormi-theme"
+    },
+    {
       "name": "Ochre",
       "url": "https://github.com/limehawk/omarchy-ochre-theme"
+    },
+    {
+      "name": "Ochre",
+      "url": "https://github.com/bjarneo/omarchy-ochre-theme",
+      "slug": "ochre-bjarneo"
+    },
+    {
+      "name": "Octane",
+      "url": "https://github.com/dmitriichumakov/omarchy-octane-theme"
+    },
+    {
+      "name": "Odyssey",
+      "url": "https://github.com/Anky209e/omarchy-odyssey-theme"
+    },
+    {
+      "name": "Old Bone",
+      "url": "https://github.com/erikrjohansson/omarchy-old-bone-theme"
+    },
+    {
+      "name": "Old Library",
+      "url": "https://github.com/Isaiah-Jalsevac/omarchy-old-library-theme"
     },
     {
       "name": "Oligarchy",
       "url": "https://github.com/EF-Code/omarchy-oligarchy-theme"
     },
     {
+      "name": "Olivetti",
+      "url": "https://github.com/elwoodradley/omarchy-olivetti-theme"
+    },
+    {
       "name": "Olympus",
       "url": "https://github.com/Jxanpi/omarchy-olympus-theme"
+    },
+    {
+      "name": "Oma Christmas",
+      "url": "https://github.com/owenwexler/omarchy-oma-christmas-theme"
     },
     {
       "name": "Omablue",
       "url": "https://github.com/4m1z/omarchy-omablue-theme"
     },
     {
+      "name": "omacake",
+      "url": "https://github.com/FGod47/omarchy-omacake-theme"
+    },
+    {
       "name": "Omacarchy",
       "url": "https://github.com/RiO7MAKK3R/omarchy-omacarchy-theme"
+    },
+    {
+      "name": "Omaclaus",
+      "url": "https://github.com/badenpiland/omarchy-omaclaus-theme"
     },
     {
       "name": "Omacon",
@@ -2007,6 +3931,22 @@
       "url": "https://github.com/brianblakely/omarchy-omaled-theme"
     },
     {
+      "name": "Omapult",
+      "url": "https://github.com/niteover/omarchy-omapult-theme"
+    },
+    {
+      "name": "Omarchmas",
+      "url": "https://github.com/tonydeagle/omarchy-omarchmas-theme"
+    },
+    {
+      "name": "Omarchy Cinque Lite - DHH Edition",
+      "url": "https://github.com/techaeris/omarchy-cinque-lite-theme"
+    },
+    {
+      "name": "Omarchy Mikasa Theme",
+      "url": "https://github.com/Abdullah-5603/omarchy-mikasa-theme"
+    },
+    {
       "name": "Omarchy Raiders",
       "url": "https://github.com/itsMattGuenther/omarchy-omarchy-raiders-theme"
     },
@@ -2015,8 +3955,16 @@
       "url": "https://github.com/itsMattGuenther/omarchy-omarchy-things-theme"
     },
     {
+      "name": "Omarchy Velvet",
+      "url": "https://github.com/28allday/omarchy-velvet-theme"
+    },
+    {
       "name": "Omarchy95",
       "url": "https://github.com/atif-1402/omarchy-omarchy95-theme"
+    },
+    {
+      "name": "OmarchyXP — Retro Series Lite",
+      "url": "https://github.com/techaeris/omarchy-omarchyxp-retro-series-lite-theme"
     },
     {
       "name": "Omartrix Pilled",
@@ -2031,8 +3979,20 @@
       "url": "https://github.com/0x1ocean/omarchy-omatrix-theme"
     },
     {
+      "name": "OMFUG",
+      "url": "https://github.com/Devis99/omarchy-omfug-theme"
+    },
+    {
       "name": "Omiga 500",
       "url": "https://github.com/rogunlimited-hub/omarchy-omiga-500-theme"
+    },
+    {
+      "name": "Omotenashi",
+      "url": "https://github.com/DonnieFi/omarchy-omotenashi-theme"
+    },
+    {
+      "name": "Omotenashi Dark",
+      "url": "https://github.com/DonnieFi/omarchy-omotenashi-dark-theme"
     },
     {
       "name": "One Dark",
@@ -2047,8 +4007,33 @@
       "url": "https://github.com/jlopezxs/omarchy-one-dark-pro-darker-theme"
     },
     {
+      "name": "One Dark v2",
+      "url": "https://github.com/bjarneo/omarchy-one-dark-v2-theme"
+    },
+    {
+      "name": "One Light v2",
+      "url": "https://github.com/bjarneo/omarchy-one-light-v2-theme"
+    },
+    {
+      "name": "One More Moon",
+      "url": "https://github.com/Devis99/omarchy-one-more-moon-theme"
+    },
+    {
+      "name": "One Nation Under God",
+      "url": "https://github.com/ryants51/omarchy-one-nation-under-god-theme"
+    },
+    {
+      "name": "One Nation Under God Light",
+      "url": "https://github.com/ryants51/omarchy-one-nation-under-god-light-theme"
+    },
+    {
       "name": "One Piece",
       "url": "https://github.com/SpendIce/omarchy-one-piece-theme"
+    },
+    {
+      "name": "One Piece Theme",
+      "url": "https://github.com/Nikhil00437/omarchy-one-piece-theme",
+      "slug": "one-piece-nikhil00437"
     },
     {
       "name": "Onyx",
@@ -2059,12 +4044,48 @@
       "url": "https://github.com/AlxWolfenstein97/omarchy-operation-galuga-theme"
     },
     {
+      "name": "Oppacrypt",
+      "url": "https://github.com/hexawulf/omarchy-oppacrypt-theme"
+    },
+    {
+      "name": "Opus",
+      "url": "https://github.com/leoreinaux/omarchy-opus-theme"
+    },
+    {
+      "name": "Orbital Aurora",
+      "url": "https://github.com/advocu/omarchy-orbital-aurora-theme"
+    },
+    {
+      "name": "Orbital Drift",
+      "url": "https://github.com/Acid-hastam/omarchy-orbital-drift-theme"
+    },
+    {
       "name": "Orion 1993",
       "url": "https://github.com/dennisp80/omarchy-orion-1993-theme"
     },
     {
+      "name": "Osaka Daybreak",
+      "url": "https://github.com/terrizoaguimor/omarchy-osaka-daybreak-theme"
+    },
+    {
+      "name": "Osaka Jade",
+      "url": "https://github.com/omacom/omarchy-osaka-jade-theme"
+    },
+    {
+      "name": "Osaka Nights",
+      "url": "https://github.com/terrizoaguimor/omarchy-osaka-nights-theme"
+    },
+    {
       "name": "Osaka Tree",
       "url": "https://github.com/AnoopLamba/omarchy-osaka-tree-theme"
+    },
+    {
+      "name": "OsmSec",
+      "url": "https://github.com/OsmSec/omarchy-osmsec-theme"
+    },
+    {
+      "name": "Ouranios Pharos",
+      "url": "https://github.com/berrimi/omarchy-ouranios-pharos-theme"
     },
     {
       "name": "Outpost",
@@ -2073,6 +4094,14 @@
     {
       "name": "Oxford",
       "url": "https://github.com/HANCORE-linux/omarchy-oxford-theme"
+    },
+    {
+      "name": "Oxide Pixel",
+      "url": "https://github.com/jlopezlira/omarchy-oxide-pixel-theme"
+    },
+    {
+      "name": "Oxide Siren (鏽幕魅影)",
+      "url": "https://github.com/hexawulf/omarchy-oxide-siren-theme"
     },
     {
       "name": "Oxocarbon Dark",
@@ -2087,16 +4116,32 @@
       "url": "https://github.com/ncr/omarchy-p-bloom-theme"
     },
     {
+      "name": "Pacific Atlas",
+      "url": "https://github.com/c8h10n4o2-b/omarchy-pacific-atlas-theme"
+    },
+    {
       "name": "Pagan",
       "url": "https://github.com/c0ze/omarchy-pagan-theme"
+    },
+    {
+      "name": "Palenight v2",
+      "url": "https://github.com/bjarneo/omarchy-palenight-v2-theme"
     },
     {
       "name": "Pandora",
       "url": "https://github.com/imbypass/omarchy-pandora-theme"
     },
     {
+      "name": "Papaya",
+      "url": "https://github.com/maplepreneur/Papaya"
+    },
+    {
       "name": "Paper Dragon",
       "url": "https://github.com/elwoodradley/omarchy-paper-dragon-theme"
+    },
+    {
+      "name": "PaperColor Light v2",
+      "url": "https://github.com/bjarneo/omarchy-papercolor-light-v2-theme"
     },
     {
       "name": "Papyrus Islands",
@@ -2109,6 +4154,14 @@
     {
       "name": "Paraguay",
       "url": "https://github.com/maospy/omarchy-paraguay"
+    },
+    {
+      "name": "Patch Dark",
+      "url": "https://github.com/novuon/omarchy-patch-dark-theme"
+    },
+    {
+      "name": "Patch Light",
+      "url": "https://github.com/novuon/omarchy-patch-light-theme"
     },
     {
       "name": "Pathos",
@@ -2139,6 +4192,10 @@
       "url": "https://github.com/saxonmurray85-ops/omarchy-penguin-bomber-theme"
     },
     {
+      "name": "Pequod",
+      "url": "https://github.com/Devis99/omarchy-pequod-theme"
+    },
+    {
       "name": "Periphery",
       "url": "https://github.com/r-bart/omarchy-periphery-theme"
     },
@@ -2151,8 +4208,40 @@
       "url": "https://github.com/MayberryDT/omarchy-permafrost-theme"
     },
     {
+      "name": "Persia",
+      "url": "https://github.com/FarzadHayat/omarchy-persia-theme"
+    },
+    {
+      "name": "Peski Dark",
+      "url": "https://github.com/dealenx/omarchy-peski-dark-theme"
+    },
+    {
+      "name": "Peski Light",
+      "url": "https://github.com/dealenx/omarchy-peski-light-theme"
+    },
+    {
+      "name": "Pharos",
+      "url": "https://github.com/berrimi/omarchy-pharos-theme"
+    },
+    {
+      "name": "Phonk",
+      "url": "https://github.com/OldJobobo/omarchy-phonk-theme"
+    },
+    {
+      "name": "PHOSPHOR",
+      "url": "https://github.com/myksyut/omarchy-phosphor-theme"
+    },
+    {
       "name": "PhosphorOS",
       "url": "https://github.com/OldJobobo/omarchy-phosphor-os-theme"
+    },
+    {
+      "name": "Piedmont Gold",
+      "url": "https://github.com/wesleygrimes/omarchy-piedmont-gold-theme"
+    },
+    {
+      "name": "Piedmont Gold Light",
+      "url": "https://github.com/wesleygrimes/omarchy-piedmont-gold-light-theme"
     },
     {
       "name": "Pieta",
@@ -2171,12 +4260,52 @@
       "url": "https://github.com/jellespijker/omarchy-pink-fluffy-unicorn-theme"
     },
     {
+      "name": "Pinup",
+      "url": "https://github.com/OldJobobo/omarchy-pinup-theme"
+    },
+    {
+      "name": "Pistachio Dark",
+      "url": "https://github.com/itskaitou/omarchy-pistachio-dark-theme"
+    },
+    {
+      "name": "Pistachio Light",
+      "url": "https://github.com/itskaitou/omarchy-pistachio-light-theme"
+    },
+    {
+      "name": "Pixel Art",
+      "url": "https://github.com/Raj-Jagadeesh-A-P/omarchy-pixel-art-theme"
+    },
+    {
+      "name": "Pixel flower",
+      "url": "https://github.com/berrimi/omarchy-pixel-flower-theme"
+    },
+    {
+      "name": "Pixel Quest Enhanced",
+      "url": "https://github.com/nuhrds01-cmd/omarchy-pixel-quest-enhanced-theme"
+    },
+    {
+      "name": "Planet Neptune",
+      "url": "https://github.com/advocu/omarchy-planet-neptune-theme"
+    },
+    {
+      "name": "Plenty Dark",
+      "url": "https://github.com/crmne/omarchy-plenty-dark-theme"
+    },
+    {
+      "name": "Plenty Light",
+      "url": "https://github.com/crmne/omarchy-plenty-light-theme"
+    },
+    {
       "name": "pmndrs",
       "url": "https://github.com/leweyse/omarchy-pmndrs-theme"
     },
     {
       "name": "Pocket Planet",
       "url": "https://github.com/jennabrinning/omarchy-pocket-planet-theme"
+    },
+    {
+      "name": "Poimandres v2",
+      "url": "https://github.com/bjarneo/omarchy-poimandres-v2-theme"
     },
     {
       "name": "Pokemon",
@@ -2191,8 +4320,24 @@
       "url": "https://github.com/BrunooMoniz/omarchy-pomarchy-escuro-theme"
     },
     {
+      "name": "Porcelain",
+      "url": "https://github.com/daniel-felipe/omarchy-porcelain-theme"
+    },
+    {
+      "name": "Porchlight",
+      "url": "https://github.com/OldJobobo/omarchy-porchlight-theme"
+    },
+    {
+      "name": "Porta Aeterna",
+      "url": "https://github.com/selessi-dev/omarchy-porta-aeterna-theme"
+    },
+    {
       "name": "Portal",
       "url": "https://github.com/trevritchie/omarchy-portal-theme"
+    },
+    {
+      "name": "Praus",
+      "url": "https://github.com/parker-brown-family/omarchy-praus-theme"
     },
     {
       "name": "Pretty CVNT",
@@ -2202,6 +4347,22 @@
     {
       "name": "Pripyat",
       "url": "https://github.com/nibra180/omarchy-pripyat-theme"
+    },
+    {
+      "name": "Prism Dark",
+      "url": "https://github.com/eudunitrwe/omarchy-prism-dark-theme"
+    },
+    {
+      "name": "Prisme",
+      "url": "https://github.com/Foufou-exe/omarchy-prisme-theme"
+    },
+    {
+      "name": "Provence Dark",
+      "url": "https://github.com/Morganczech/omarchy-provence-dark-theme"
+    },
+    {
+      "name": "Provence Light",
+      "url": "https://github.com/Morganczech/omarchy-provence-light-theme"
     },
     {
       "name": "Pulsar",
@@ -2228,6 +4389,10 @@
       "url": "https://github.com/xguot/omarchy-qianli-theme"
     },
     {
+      "name": "Quattro",
+      "url": "https://github.com/us19794/quattro-theme"
+    },
+    {
       "name": "Quattro Sunset",
       "url": "https://github.com/sthuizen/omarchy-quattro-sunset-theme"
     },
@@ -2248,8 +4413,20 @@
       "url": "https://github.com/avinashjoshi/omarchy-quiet-galaxy-theme"
     },
     {
+      "name": "Quiet Graphite",
+      "url": "https://github.com/88srzh/omarchy-quiet-graphite-theme"
+    },
+    {
+      "name": "Quiet Hours",
+      "url": "https://github.com/leoreinaux/omarchy-quiet-hours-theme"
+    },
+    {
       "name": "Railroad Visions",
       "url": "https://github.com/mattbbia/railroad-visions-omarchy"
+    },
+    {
+      "name": "Rain King",
+      "url": "https://github.com/leoreinaux/omarchy-rain-king-theme"
     },
     {
       "name": "Rain Shift",
@@ -2264,12 +4441,28 @@
       "url": "https://github.com/atif-1402/omarchy-rainynight-theme"
     },
     {
+      "name": "Ravenna",
+      "url": "https://github.com/moorgv/omarchy-ravenna-theme"
+    },
+    {
       "name": "Ready Player One",
       "url": "https://github.com/twodogsdave/Ready-Player-One"
     },
     {
+      "name": "Rebel Rebel",
+      "url": "https://github.com/signaldirective/rebel-rebel"
+    },
+    {
+      "name": "Recife",
+      "url": "https://github.com/leoreinaux/omarchy-recife-theme"
+    },
+    {
       "name": "Red Bull F1",
       "url": "https://github.com/Byte-tumtum/omarchy-red-bull-f1-theme"
+    },
+    {
+      "name": "RED JAPAN",
+      "url": "https://github.com/gitpro-cipher/Omarchy-Red"
     },
     {
       "name": "Red Monarch",
@@ -2280,12 +4473,40 @@
       "url": "https://github.com/ferlemes/omarchy-red-pill-theme"
     },
     {
+      "name": "Red Rock",
+      "url": "https://github.com/EldonYoder/omarchy-red-rock-theme"
+    },
+    {
+      "name": "Red Zenith",
+      "url": "https://github.com/dmitriichumakov/omarchy-red-zenith-theme"
+    },
+    {
       "name": "REDDCS",
       "url": "https://github.com/mohamedredachakir/LINUX-OMARCHY-REDDCS"
     },
     {
       "name": "Reds Not Dead",
       "url": "https://github.com/NotProniss/reds-not-dead"
+    },
+    {
+      "name": "Redshift Reverie (暮霞思偶)",
+      "url": "https://github.com/hexawulf/omarchy-redshift-reverie-theme"
+    },
+    {
+      "name": "Refugio",
+      "url": "https://github.com/jandydisla/refugio"
+    },
+    {
+      "name": "Relativity",
+      "url": "https://github.com/joseruimemory/omarchy-relativity-theme"
+    },
+    {
+      "name": "Relativity Dark",
+      "url": "https://github.com/joseruimemory/omarchy-relativity-dark-theme"
+    },
+    {
+      "name": "Resonant Archon",
+      "url": "https://github.com/3d02/omarchy-resonant-archon-theme"
     },
     {
       "name": "Retro '82",
@@ -2316,6 +4537,14 @@
       "url": "https://github.com/bjarneo/omarchy-reverie-theme"
     },
     {
+      "name": "Revolution",
+      "url": "https://github.com/SledgeHammer1776/omarchy-revolution-theme"
+    },
+    {
+      "name": "Rewind",
+      "url": "https://github.com/xxtj1xx/omarchy-rewind-theme"
+    },
+    {
       "name": "Reze",
       "url": "https://github.com/oz456/omarchy-reze-theme"
     },
@@ -2340,8 +4569,16 @@
       "url": "https://github.com/YassineSawahi/omarchy-riso-theme"
     },
     {
+      "name": "Risograph",
+      "url": "https://github.com/oliverwiemers/omarchy-risograph-theme"
+    },
+    {
       "name": "Ristretto Light",
       "url": "https://github.com/brokkoli71/omarchy-ristretto-light-theme"
+    },
+    {
+      "name": "Riverlight",
+      "url": "https://github.com/xxtj1xx/omarchy-riverlight-theme"
     },
     {
       "name": "Roadster",
@@ -2360,8 +4597,32 @@
       "url": "https://github.com/signaldirective/robco-mojave"
     },
     {
+      "name": "RobCo Phosphor",
+      "url": "https://github.com/knurkus/omarchy-robco-phosphor-theme"
+    },
+    {
       "name": "RobZee84",
       "url": "https://github.com/robzolkos/omarchy-robzee84-theme"
+    },
+    {
+      "name": "Roll Again",
+      "url": "https://github.com/Devis99/omarchy-roll-again-theme"
+    },
+    {
+      "name": "Romakase",
+      "url": "https://github.com/bjarneo/omarchy-romakase-theme"
+    },
+    {
+      "name": "Romakase Light",
+      "url": "https://github.com/bjarneo/omarchy-romakase-light-theme"
+    },
+    {
+      "name": "Roman Telescope",
+      "url": "https://github.com/Mauricio-xx/omarchy-roman-telescope-theme"
+    },
+    {
+      "name": "Romance",
+      "url": "https://github.com/bjarneo/omarchy-romance-theme"
     },
     {
       "name": "Roots Reggae",
@@ -2370,6 +4631,14 @@
     {
       "name": "Rosary",
       "url": "https://github.com/whelanh/omarchy-rosary-theme"
+    },
+    {
+      "name": "Rose Ink",
+      "url": "https://github.com/EmilsValdmanis/omarchy-rose-ink-theme"
+    },
+    {
+      "name": "Rose Meridian",
+      "url": "https://github.com/Devis99/omarchy-rose-meridian-theme"
     },
     {
       "name": "Rose of Dune",
@@ -2384,12 +4653,36 @@
       "url": "https://github.com/Memnoc/omarchy-rose-pine-moon-theme"
     },
     {
+      "name": "Rosé Pine Dawn v2",
+      "url": "https://github.com/bjarneo/omarchy-rose-pine-dawn-v2-theme"
+    },
+    {
+      "name": "Rosé Pine v2",
+      "url": "https://github.com/bjarneo/omarchy-rose-pine-v2-theme"
+    },
+    {
       "name": "Royal",
       "url": "https://github.com/notSagyo/omarchy-royal-theme"
     },
     {
+      "name": "RubyLLM Dark",
+      "url": "https://github.com/crmne/omarchy-ruby-llm-dark-theme"
+    },
+    {
+      "name": "RubyLLM Light",
+      "url": "https://github.com/crmne/omarchy-ruby-llm-light-theme"
+    },
+    {
+      "name": "Rubí OLED",
+      "url": "https://github.com/megga-ernesto/elmegga.rubi-oled"
+    },
+    {
       "name": "Rundfunk",
       "url": "https://github.com/vlaktaks/rundfunk"
+    },
+    {
+      "name": "Rushlight",
+      "url": "https://github.com/berrimi/omarchy-rushlight-theme"
     },
     {
       "name": "Rustleaf",
@@ -2402,6 +4695,14 @@
     {
       "name": "Sadame",
       "url": "https://github.com/enderkus/omarchy-sadame-theme"
+    },
+    {
+      "name": "Sadequain",
+      "url": "https://github.com/ahad26/omarchy-sadequain-theme"
+    },
+    {
+      "name": "Saffron",
+      "url": "https://github.com/oliverwiemers/omarchy-saffron-theme"
     },
     {
       "name": "SAGA",
@@ -2420,6 +4721,22 @@
       "url": "https://github.com/OldJobobo/omarchy-sakura-mochi-theme"
     },
     {
+      "name": "Sakura Signal",
+      "url": "https://github.com/dmitriichumakov/omarchy-sakura-signal-theme"
+    },
+    {
+      "name": "Sakura Vampire",
+      "url": "https://github.com/OldJobobo/omarchy-sakura-vampire-theme"
+    },
+    {
+      "name": "Sanctuary",
+      "url": "https://github.com/rob2git/sanctuary-theme"
+    },
+    {
+      "name": "Sand World",
+      "url": "https://github.com/dneutrino/omarchy-sand-world-theme"
+    },
+    {
       "name": "Sandstone Dark",
       "url": "https://github.com/YassineSawahi/omarchy-sandstone-dark-theme"
     },
@@ -2432,12 +4749,60 @@
       "url": "https://github.com/HANCORE-linux/omarchy-sapphire-theme"
     },
     {
+      "name": "Saturn",
+      "url": "https://github.com/advocu/omarchy-saturn-theme"
+    },
+    {
+      "name": "Saturnian Moons",
+      "url": "https://github.com/advocu/omarchy-saturnian-moons-theme"
+    },
+    {
+      "name": "Scarlet Carson",
+      "url": "https://github.com/Devis99/omarchy-scarlet-carson-theme"
+    },
+    {
+      "name": "Scarlet Raven",
+      "url": "https://github.com/nismerf/omarchy-scarlet-raven-theme"
+    },
+    {
+      "name": "Scooby Doo",
+      "url": "https://github.com/OldJobobo/omarchy-scooby-doo-theme"
+    },
+    {
       "name": "Scuderia",
       "url": "https://github.com/Minihercules317/omarchy-scuderia-theme"
     },
     {
+      "name": "Sea Glaze",
+      "url": "https://github.com/dmitriichumakov/omarchy-sea-glaze-theme"
+    },
+    {
       "name": "SeaShells",
       "url": "https://github.com/odysseyalive/omarchy-seashells-theme"
+    },
+    {
+      "name": "Sekigan 隻眼 (Sekigan no Shōkaiki)",
+      "url": "https://github.com/hexawulf/omarchy-sekigan-theme"
+    },
+    {
+      "name": "Selene",
+      "url": "https://github.com/advocu/omarchy-selene-theme"
+    },
+    {
+      "name": "Semper Paratus",
+      "url": "https://github.com/salmun-nister/omarchy-semper-paratus-theme"
+    },
+    {
+      "name": "Sephiroth",
+      "url": "https://github.com/terencepatrickdean-commits/omarchy-sephiroth-theme"
+    },
+    {
+      "name": "Sequoia Dark",
+      "url": "https://github.com/agworkgit/omarchy-sequoia-dark-theme"
+    },
+    {
+      "name": "Sequoia Light",
+      "url": "https://github.com/hellwigio/omarchy-sequoia-light-theme"
     },
     {
       "name": "Serenity",
@@ -2456,12 +4821,20 @@
       "url": "https://github.com/vispobish01-netizen/omarchy-shadow-theme"
     },
     {
+      "name": "Shadow Moses Computer Room",
+      "url": "https://github.com/kn-src/omarchy-shadow-moses-computer-room-theme"
+    },
+    {
       "name": "Shanghai Night",
       "url": "https://github.com/rwanglq-ctrl/omarchy-shanghai-night-theme"
     },
     {
       "name": "Shanxi",
       "url": "https://github.com/rwanglq-ctrl/omarchy-shanxi-theme"
+    },
+    {
+      "name": "Shellac",
+      "url": "https://github.com/Devis99/omarchy-shellac-theme"
     },
     {
       "name": "Shinchan",
@@ -2488,6 +4861,46 @@
       "url": "https://github.com/simpleprim8/omarchy-singularity-theme"
     },
     {
+      "name": "Skerry Aurora",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-aurora-theme"
+    },
+    {
+      "name": "Skerry Dawn",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-dawn-theme"
+    },
+    {
+      "name": "Skerry Dusk",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-dusk-theme"
+    },
+    {
+      "name": "Skerry Forest",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-forest-theme"
+    },
+    {
+      "name": "Skerry Graphite",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-graphite-theme"
+    },
+    {
+      "name": "Skerry Lagoon",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-lagoon-theme"
+    },
+    {
+      "name": "Skerry Nebula",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-nebula-theme"
+    },
+    {
+      "name": "Skerry Night",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-night-theme"
+    },
+    {
+      "name": "Skerry Tahoe",
+      "url": "https://github.com/gabrielandre-math/omarchy-skerry-tahoe-theme"
+    },
+    {
+      "name": "Skyfall",
+      "url": "https://github.com/oliverwiemers/omarchy-skyfall-theme"
+    },
+    {
       "name": "Skyrim",
       "url": "https://github.com/Minihercules317/omarchy-skyrim-theme"
     },
@@ -2504,6 +4917,22 @@
       "url": "https://github.com/demian0311/omarchy-slate-light-theme"
     },
     {
+      "name": "Sleep Token",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-sleep-token-theme"
+    },
+    {
+      "name": "Sleighride",
+      "url": "https://github.com/erikrjohansson/omarchy-sleighride-theme"
+    },
+    {
+      "name": "Slipstream",
+      "url": "https://github.com/Kernlux/omarchy-slipstream-theme"
+    },
+    {
+      "name": "Slough House",
+      "url": "https://github.com/Devis99/omarchy-slough-house-theme"
+    },
+    {
       "name": "Snow",
       "url": "https://github.com/bjarneo/omarchy-snow-theme"
     },
@@ -2514,6 +4943,10 @@
     {
       "name": "Socrates",
       "url": "https://github.com/michtesar/omarchy-socrates-theme"
+    },
+    {
+      "name": "Soft Echoes",
+      "url": "https://github.com/HANCORE-linux/omarchy-soft-echoes-theme"
     },
     {
       "name": "Softteal",
@@ -2528,6 +4961,14 @@
       "url": "https://github.com/leaflessbranch/omarchy-solar-relic-theme"
     },
     {
+      "name": "Solaris",
+      "url": "https://github.com/ryx9/omarchy-solaris"
+    },
+    {
+      "name": "Solaris Eclipse",
+      "url": "https://github.com/aristotelianay/omarchy-solaris-eclipse-theme"
+    },
+    {
       "name": "Solarized",
       "url": "https://github.com/Gazler/omarchy-solarized-theme"
     },
@@ -2540,8 +4981,28 @@
       "url": "https://github.com/dfrico/omarchy-solarized-light-theme"
     },
     {
+      "name": "Solarized Light v2",
+      "url": "https://github.com/bjarneo/omarchy-solarized-light-v2-theme"
+    },
+    {
       "name": "Solarized Osaka",
       "url": "https://github.com/motorsss/omarchy-solarizedosaka-theme"
+    },
+    {
+      "name": "Solarized v2",
+      "url": "https://github.com/bjarneo/omarchy-solarized-v2-theme"
+    },
+    {
+      "name": "Solco Dark",
+      "url": "https://github.com/crmne/omarchy-solco-dark-theme"
+    },
+    {
+      "name": "Solco Light",
+      "url": "https://github.com/crmne/omarchy-solco-light-theme"
+    },
+    {
+      "name": "Solitary Vigil (孤燈守夜)",
+      "url": "https://github.com/hexawulf/omarchy-solitary-vigil-theme"
     },
     {
       "name": "Solitude",
@@ -2552,6 +5013,14 @@
       "url": "https://github.com/isti2415/omarchy-sorbet-noir-theme"
     },
     {
+      "name": "Sourcerer",
+      "url": "https://github.com/oliverwiemers/omarchy-sourcerer-theme"
+    },
+    {
+      "name": "South Jutland Coffee Table",
+      "url": "https://github.com/imothar/omarchy-south-jutland-coffee-table-theme"
+    },
+    {
       "name": "Sovereign",
       "url": "https://github.com/YassineSawahi/omarchy-sovereign-theme"
     },
@@ -2560,12 +5029,24 @@
       "url": "https://github.com/stevederico/omarchy-space-theme"
     },
     {
+      "name": "Space Era",
+      "url": "https://github.com/diogogc/SpaceEraTheme"
+    },
+    {
       "name": "Space Marine",
       "url": "https://github.com/anmolsharma152/omarchy-space-marine-theme"
     },
     {
       "name": "Space Monkey",
       "url": "https://github.com/TyRichards/omarchy-space-monkey-theme"
+    },
+    {
+      "name": "space-clock",
+      "url": "https://github.com/advocu/omarchy-space-clock-theme"
+    },
+    {
+      "name": "SpaceX",
+      "url": "https://github.com/ninepointlabs/omarchy-spacex-theme"
     },
     {
       "name": "Spark",
@@ -2588,8 +5069,32 @@
       "url": "https://github.com/WhiskeyTangoFussell/omarchy-spectrum-theme"
     },
     {
+      "name": "Speedline",
+      "url": "https://github.com/bjarneo/omarchy-speedline-theme"
+    },
+    {
+      "name": "Spiderman",
+      "url": "https://github.com/milky86x/spiderman"
+    },
+    {
+      "name": "Spread Shot",
+      "url": "https://github.com/wiseman-umanah/omarchy-spread-shot-theme"
+    },
+    {
       "name": "Spring",
       "url": "https://github.com/SirJul1337/omarchy-spring-theme"
+    },
+    {
+      "name": "Stable Dark",
+      "url": "https://github.com/jstxn/omarchy-stable-dark-theme"
+    },
+    {
+      "name": "Stable Light",
+      "url": "https://github.com/jstxn/omarchy-stable-light-theme"
+    },
+    {
+      "name": "Star Wars",
+      "url": "https://github.com/devSviat/omarchy-star-wars-theme"
     },
     {
       "name": "Stargate SG-1",
@@ -2604,8 +5109,16 @@
       "url": "https://github.com/r-bart/omarchy-starsend-theme"
     },
     {
+      "name": "Starship",
+      "url": "https://github.com/cube-one-ber/omarchy-starship-theme"
+    },
+    {
       "name": "Steam Modern",
       "url": "https://github.com/rosakodu/steam-modern"
+    },
+    {
+      "name": "Steelbow",
+      "url": "https://github.com/Bulkhead-Studio/omarchy-steelbow-theme"
     },
     {
       "name": "Stella Maris",
@@ -2620,6 +5133,10 @@
       "url": "https://github.com/hammwl55-creator/omarchy-sticker-bomarchy-theme"
     },
     {
+      "name": "Still Noir",
+      "url": "https://github.com/in1yan/still-noir"
+    },
+    {
       "name": "Stillmoon",
       "url": "https://github.com/atif-1402/omarchy-stillmoon-theme"
     },
@@ -2630,6 +5147,18 @@
     {
       "name": "Stillwood",
       "url": "https://github.com/shresth-dwivedi/omarchy-stillwood-theme"
+    },
+    {
+      "name": "Stint 95",
+      "url": "https://github.com/leoreinaux/omarchy-stint-95-theme"
+    },
+    {
+      "name": "Stoic Maxims",
+      "url": "https://github.com/crueber/omarchy-stoic-maxims-theme"
+    },
+    {
+      "name": "Stormgild",
+      "url": "https://github.com/Kernlux/omarchy-stormgild-theme"
     },
     {
       "name": "Stormlight",
@@ -2648,8 +5177,44 @@
       "url": "https://github.com/MayberryDT/omarchy-study-theme"
     },
     {
+      "name": "Su7 Ultra Night",
+      "url": "https://github.com/rwanglq-ctrl/omarchy-su7-ultra-night-theme"
+    },
+    {
+      "name": "Su7 Ultra Parrot Green",
+      "url": "https://github.com/rwanglq-ctrl/omarchy-su7-ultra-parrot-green-theme"
+    },
+    {
       "name": "Sub",
       "url": "https://github.com/sgt-nylle/omarchy-sub-theme"
+    },
+    {
+      "name": "Submerged",
+      "url": "https://github.com/tobiasdosdal/omarchy-submerged-theme"
+    },
+    {
+      "name": "Sumi",
+      "url": "https://github.com/HANCORE-linux/omarchy-sumi-theme"
+    },
+    {
+      "name": "Sumi Day",
+      "url": "https://github.com/erikrjohansson/omarchy-sumi-day-theme"
+    },
+    {
+      "name": "Sumi Night",
+      "url": "https://github.com/erikrjohansson/omarchy-sumi-night-theme"
+    },
+    {
+      "name": "Sumika 機械の栖 (Kikai no Sumika)",
+      "url": "https://github.com/hexawulf/omarchy-sumika-theme"
+    },
+    {
+      "name": "Sun",
+      "url": "https://github.com/advocu/omarchy-sun-theme"
+    },
+    {
+      "name": "Sunbreak",
+      "url": "https://github.com/moorgv/omarchy-sunbreak-theme"
     },
     {
       "name": "Sunbringer",
@@ -2664,6 +5229,11 @@
       "url": "https://github.com/rondilley/omarchy-sunset-theme"
     },
     {
+      "name": "Sunset",
+      "url": "https://github.com/bjarneo/omarchy-sunset-theme",
+      "slug": "sunset-bjarneo"
+    },
+    {
       "name": "Sunset At The Beach",
       "url": "https://github.com/mahardhitama/omarchy-sunset-at-the-beach-theme"
     },
@@ -2676,6 +5246,22 @@
       "url": "https://github.com/TyRichards/omarchy-super-game-bro-theme"
     },
     {
+      "name": "Supernal",
+      "url": "https://github.com/TyphooN-/omarchy-supernal-theme"
+    },
+    {
+      "name": "Supremat",
+      "url": "https://github.com/elwoodradley/omarchy-supremat-theme"
+    },
+    {
+      "name": "Surveillance Capitalism",
+      "url": "https://github.com/Devis99/omarchy-surveillance-capitalism-theme"
+    },
+    {
+      "name": "Symfony Night",
+      "url": "https://github.com/cvtmal/omarchy-symfony-night-theme"
+    },
+    {
       "name": "Synctax",
       "url": "https://github.com/pxllbt/synctax"
     },
@@ -2684,8 +5270,16 @@
       "url": "https://github.com/omacom/omarchy-synthwave84-theme"
     },
     {
+      "name": "SynthWave ’84 v2",
+      "url": "https://github.com/bjarneo/omarchy-synthwave-84-v2-theme"
+    },
+    {
       "name": "Säule",
       "url": "https://github.com/ElijahL/omarchy-saule-theme"
+    },
+    {
+      "name": "Tacit Marked",
+      "url": "https://github.com/Heladev-Hush/omarchy-tacit-marked-theme"
     },
     {
       "name": "Tahoe Day",
@@ -2700,8 +5294,16 @@
       "url": "https://github.com/SamuelCam14/taikami"
     },
     {
+      "name": "Tannenbaum",
+      "url": "https://github.com/moderncanvas/omarchy-tannenbaum-theme"
+    },
+    {
       "name": "Tarot",
       "url": "https://github.com/jjdizz1l/base16-tarot"
+    },
+    {
+      "name": "Teal 95",
+      "url": "https://github.com/JoonasM/omarchy-teal-95-theme"
     },
     {
       "name": "Tekk-o-ween",
@@ -2715,6 +5317,10 @@
     {
       "name": "Temerald",
       "url": "https://github.com/Ahmad-Mtr/omarchy-temerald-theme"
+    },
+    {
+      "name": "Templar Knight",
+      "url": "https://github.com/VilhelmKMoller/omarchy-templar-knight-theme"
     },
     {
       "name": "TempleOS",
@@ -2750,8 +5356,16 @@
       "url": "https://github.com/atif-1402/omarchy-terramour-theme"
     },
     {
+      "name": "Tesla Noir",
+      "url": "https://github.com/howdycarter/omarchy-tesla-noir-theme"
+    },
+    {
       "name": "Tesla Roadster",
       "url": "https://github.com/xvvhang/omarchy-tesla-roadster-theme"
+    },
+    {
+      "name": "The Black Pharaoh",
+      "url": "https://github.com/OldJobobo/omarchy-the-black-pharaoh-theme"
     },
     {
       "name": "The Great Cities",
@@ -2764,6 +5378,22 @@
     {
       "name": "The Impossible Hotel",
       "url": "https://github.com/leaflessbranch/omarchy-the-impossible-hotel-theme"
+    },
+    {
+      "name": "The Last Inch",
+      "url": "https://github.com/OldJobobo/omarchy-the-last-inch-theme"
+    },
+    {
+      "name": "The Longest Night",
+      "url": "https://github.com/OldJobobo/omarchy-the-longest-night-theme"
+    },
+    {
+      "name": "The Loop",
+      "url": "https://github.com/OldJobobo/omarchy-the-loop-theme"
+    },
+    {
+      "name": "The Navigator",
+      "url": "https://github.com/OldJobobo/omarchy-the-navigator-theme"
     },
     {
       "name": "The Odyssey",
@@ -2782,8 +5412,24 @@
       "url": "https://github.com/eliasib13/omarchy-the-slow-rush-theme"
     },
     {
+      "name": "The Sopranos",
+      "url": "https://github.com/carmosilva-vinicius/omarchy-the-sopranos-theme"
+    },
+    {
       "name": "The Stanley Parable",
       "url": "https://github.com/AlxWolfenstein97/omarchy-stanley-parable-theme"
+    },
+    {
+      "name": "The Terror",
+      "url": "https://github.com/salmun-nister/omarchy-the-terror-theme"
+    },
+    {
+      "name": "The Terror Dark",
+      "url": "https://github.com/salmun-nister/omarchy-the-terror-dark-theme"
+    },
+    {
+      "name": "The Witcher",
+      "url": "https://github.com/roningamer47-dot/omarchy-the-witcher-theme"
     },
     {
       "name": "TheGreek",
@@ -2794,12 +5440,82 @@
       "url": "https://github.com/CerealThriller/omarchy-the-matrix-theme"
     },
     {
+      "name": "Thin Film",
+      "url": "https://github.com/xxtj1xx/omarchy-thin-film-theme"
+    },
+    {
+      "name": "Thomas Cole",
+      "url": "https://github.com/wynandt/omarchy-thomas-cole-theme"
+    },
+    {
+      "name": "Thornmere",
+      "url": "https://github.com/tonydeagle/omarchy-thornmere-theme"
+    },
+    {
+      "name": "Thornmere Nocturne",
+      "url": "https://github.com/tonydeagle/omarchy-thornmere-nocturne-theme"
+    },
+    {
       "name": "Thunder Tassels",
       "url": "https://github.com/Gleasonmt/omarchy-thunder-tassels-theme"
     },
     {
+      "name": "Thunderhead",
+      "url": "https://github.com/moorgv/omarchy-thunderhead-theme"
+    },
+    {
+      "name": "Thunderhead",
+      "url": "https://github.com/xxtj1xx/omarchy-thunderhead-theme",
+      "slug": "thunderhead-xxtj1xx"
+    },
+    {
+      "name": "Tidekeep",
+      "url": "https://github.com/OldJobobo/omarchy-tidekeep-theme"
+    },
+    {
+      "name": "Times Square 1947",
+      "url": "https://github.com/thismortalshade-crypto/omarchy-times-square-1947-theme"
+    },
+    {
+      "name": "Tinted",
+      "url": "https://github.com/mkry93/omarchy-tinted-theme"
+    },
+    {
+      "name": "Tiny Is Huge",
+      "url": "https://github.com/benredrew/omarchy-tiny-is-huge-light-theme"
+    },
+    {
       "name": "Tokyo Day",
       "url": "https://github.com/kayleg/omarchy-tokyo-day"
+    },
+    {
+      "name": "Tokyo Day",
+      "url": "https://github.com/lexeko/omarchy-tokyo-day-theme",
+      "slug": "tokyo-day-lexeko"
+    },
+    {
+      "name": "Tokyo Liftoff",
+      "url": "https://github.com/tcballard/omarchy-theme-tokyo-liftoff"
+    },
+    {
+      "name": "Tokyo Night Day v2",
+      "url": "https://github.com/bjarneo/omarchy-tokyo-night-day-v2-theme"
+    },
+    {
+      "name": "Tokyo Night Storm",
+      "url": "https://github.com/ivanskodje/omarchy-tokyo-night-storm-theme"
+    },
+    {
+      "name": "Tokyo Night V2",
+      "url": "https://github.com/bjarneo/omarchy-tokyo-night-v2-theme"
+    },
+    {
+      "name": "Tokyo Night v3",
+      "url": "https://github.com/bjarneo/omarchy-tokyo-night-v3-theme"
+    },
+    {
+      "name": "Tokyo Twilight",
+      "url": "https://github.com/Mojarras7/omarchy-tokyo-twilight-theme"
     },
     {
       "name": "Tokyoled",
@@ -2811,12 +5527,36 @@
       "url": "https://github.com/monoooki/omarchy-torrentz-hydra-theme"
     },
     {
+      "name": "Toxic Undead",
+      "url": "https://github.com/StaleUser0101/omarchy-toxic-undead-theme"
+    },
+    {
+      "name": "Trollsk",
+      "url": "https://github.com/bjarneo/omarchy-trollsk-theme"
+    },
+    {
+      "name": "Tron Ares",
+      "url": "https://github.com/AlfonDev/omarchy-tron-ares-theme"
+    },
+    {
       "name": "Tron Grid",
       "url": "https://github.com/ramaanindyaa/omarchy-tron-grid-theme"
     },
     {
+      "name": "Tron Legacy",
+      "url": "https://github.com/SandeepaPethangoda/omarchy-tron-legacy-theme"
+    },
+    {
       "name": "Tron The Legacy",
       "url": "https://github.com/Murillofilho86/omarchy-tron-the-legacy-theme"
+    },
+    {
+      "name": "Tsukikage",
+      "url": "https://github.com/TammyX44/omarchy-tsukikage-theme"
+    },
+    {
+      "name": "Tsukiyo",
+      "url": "https://github.com/abdulhafeef/omarchy-tsukiyo-theme"
     },
     {
       "name": "Turbonite",
@@ -2839,12 +5579,32 @@
       "url": "https://github.com/atif-1402/omarchy-type17-theme"
     },
     {
+      "name": "Tyre",
+      "url": "https://github.com/gaius-codius/omarchy-tyre-theme"
+    },
+    {
+      "name": "Tyre Noir",
+      "url": "https://github.com/gaius-codius/omarchy-tyre-noir-theme"
+    },
+    {
       "name": "Ultra Street Fighter IV",
       "url": "https://github.com/AlxWolfenstein97/omarchy-ultra-street-fighter-iv-theme"
     },
     {
+      "name": "Umber Ebb (赭舟待潮)",
+      "url": "https://github.com/hexawulf/omarchy-umber-ebb-theme"
+    },
+    {
       "name": "Umbrae",
       "url": "https://github.com/Binz120/umbrae"
+    },
+    {
+      "name": "Underbough",
+      "url": "https://github.com/OldJobobo/omarchy-underbough-theme"
+    },
+    {
+      "name": "Underwater",
+      "url": "https://github.com/OldJobobo/omarchy-underwater-theme"
     },
     {
       "name": "Unit-EVA-001",
@@ -2854,6 +5614,14 @@
       "name": "Untitled",
       "dead": true,
       "url": "https://github.com/niraletter/omarchy-untitled-theme"
+    },
+    {
+      "name": "Uranian Moons",
+      "url": "https://github.com/advocu/omarchy-uranian-moons-theme"
+    },
+    {
+      "name": "Uranus",
+      "url": "https://github.com/advocu/omarchy-uranus-theme"
     },
     {
       "name": "Urushi",
@@ -2882,6 +5650,18 @@
       "url": "https://github.com/Nirmal314/omarchy-van-gogh-theme"
     },
     {
+      "name": "Vantablack OLED",
+      "url": "https://github.com/AdamIshbib/vantablack-oled"
+    },
+    {
+      "name": "Vantablack v2",
+      "url": "https://github.com/bjarneo/omarchy-vantablack-v2-theme"
+    },
+    {
+      "name": "Vaporwave",
+      "url": "https://github.com/signaldirective/vaporwave"
+    },
+    {
       "name": "Vast Snow Mountains",
       "url": "https://github.com/Linar46/omarchy-vast-snow-mountains-theme"
     },
@@ -2890,12 +5670,20 @@
       "url": "https://github.com/r-bart/omarchy-vault-theme"
     },
     {
+      "name": "Vellum",
+      "url": "https://github.com/OldJobobo/omarchy-vellum-theme"
+    },
+    {
       "name": "Velocity",
       "url": "https://github.com/perfektnacht/omarchy-velocity-theme"
     },
     {
       "name": "Velora",
       "url": "https://github.com/shoxjaxon-atabayev/omarchy-velora-theme"
+    },
+    {
+      "name": "Velvet Dusk",
+      "url": "https://github.com/m7sh/velvet-dusk-theme"
     },
     {
       "name": "Velvet Night",
@@ -2910,13 +5698,25 @@
       "url": "https://github.com/mattbbia/venice-from-above-omarchy"
     },
     {
+      "name": "Venus",
+      "url": "https://github.com/advocu/omarchy-venus-theme"
+    },
+    {
       "name": "Vercel",
       "dead": true,
       "url": "https://github.com/somerocketeer/omarchy-vercel-theme"
     },
     {
+      "name": "Vermillion Road",
+      "url": "https://github.com/OldJobobo/omarchy-vermillion-road-theme"
+    },
+    {
       "name": "Vesper",
       "url": "https://github.com/thmoee/omarchy-vesper-theme"
+    },
+    {
+      "name": "Vespers",
+      "url": "https://github.com/jpo/omarchy-vespers-theme"
     },
     {
       "name": "vhs80",
@@ -2929,6 +5729,10 @@
     {
       "name": "Vice City",
       "url": "https://github.com/lavarinimoreira/omarchy-vice-city-theme"
+    },
+    {
+      "name": "Vice Neon",
+      "url": "https://github.com/aromaron/omarchy-vice-neon-theme"
     },
     {
       "name": "Video Wallpaper",
@@ -2967,8 +5771,16 @@
       "url": "https://github.com/AkaraChen/omarchy-vitesse-light-soft-theme"
     },
     {
+      "name": "Vitruvian Man",
+      "url": "https://github.com/RootArtisan/omarchy-vitruvian-man-theme"
+    },
+    {
       "name": "Void",
       "url": "https://github.com/vyrx-dev/omarchy-void-theme"
+    },
+    {
+      "name": "Vortex",
+      "url": "https://github.com/lucasthalesmaxi-hub/omarchy-vortex-theme"
     },
     {
       "name": "Vulkanite",
@@ -2991,12 +5803,41 @@
       "url": "https://github.com/OldJobobo/omarchy-waffle-cat-theme"
     },
     {
+      "name": "Warpchy",
+      "url": "https://github.com/Jmspencer41/omarchy-warpchy-theme"
+    },
+    {
       "name": "Wasteland",
       "url": "https://github.com/perfektnacht/omarchy-wasteland-theme"
     },
     {
+      "name": "Watchmen",
+      "url": "https://github.com/OldJobobo/omarchy-watchmen-theme"
+    },
+    {
+      "name": "Water Tribe",
+      "url": "https://github.com/ryantzor/omarchy-water-tribe-theme"
+    },
+    {
       "name": "Waveform",
       "url": "https://github.com/hipsterusername/omarchy-waveform-dark-theme"
+    },
+    {
+      "name": "We ❤️ Omarchy",
+      "url": "https://github.com/owenwexler/omarchy-we-heart-omarchy-theme"
+    },
+    {
+      "name": "Webb Deep Space",
+      "url": "https://github.com/c8h10n4o2-b/omarchy-webb-deep-space"
+    },
+    {
+      "name": "Wester Drumlins",
+      "url": "https://github.com/Devis99/omarchy-wester-drumlins-theme"
+    },
+    {
+      "name": "Weyland Yutani",
+      "url": "https://github.com/OldJobobo/omarchy-weyland-yutani-theme",
+      "slug": "weyland-yutani-oldjobobo"
     },
     {
       "name": "Weyland-Yutani",
@@ -3011,6 +5852,22 @@
       "url": "https://github.com/cycclon/omarchy-white-rabbit-theme"
     },
     {
+      "name": "White v2",
+      "url": "https://github.com/bjarneo/omarchy-white-v2-theme"
+    },
+    {
+      "name": "Winarchy Dark",
+      "url": "https://github.com/inspiretelapps/omarchy-winarchy-dark-theme"
+    },
+    {
+      "name": "Winarchy Light",
+      "url": "https://github.com/inspiretelapps/omarchy-winarchy-light-theme"
+    },
+    {
+      "name": "Windows 3",
+      "url": "https://github.com/viniciuskr/omarchy-windows-3-theme"
+    },
+    {
       "name": "Windows Dark Mode",
       "url": "https://github.com/OldJobobo/omarchy-windows-dark-mode-theme"
     },
@@ -3019,8 +5876,16 @@
       "url": "https://github.com/chipkoziara/omarchy-winslow-theme"
     },
     {
+      "name": "Wood",
+      "url": "https://github.com/bjarneo/omarchy-wood-theme"
+    },
+    {
       "name": "Wuxia Night",
       "url": "https://github.com/rwanglq-ctrl/omarchy-wuxia-night-theme"
+    },
+    {
+      "name": "Wyoming Echoes",
+      "url": "https://github.com/crueber/omarchy-wyoming-echoes-theme"
     },
     {
       "name": "X-1632",
@@ -3035,8 +5900,20 @@
       "url": "https://github.com/rogunlimited-hub/omarchy-xp-horizon-theme"
     },
     {
+      "name": "Yae Miko",
+      "url": "https://github.com/merfiDEV/omarchy-yae-miko-theme"
+    },
+    {
       "name": "Yautja",
       "url": "https://github.com/neilofneils404/omarchy-yautja-theme"
+    },
+    {
+      "name": "Year of the Linux Desktop",
+      "url": "https://github.com/tcballard/omarchy-theme-year-linux-desktop"
+    },
+    {
+      "name": "Yellowstone Echoes",
+      "url": "https://github.com/crueber/omarchy-yellowstone-echoes-theme"
     },
     {
       "name": "YoRHa",
@@ -3047,16 +5924,49 @@
       "url": "https://github.com/codereport/omarchy-yosecula-theme"
     },
     {
+      "name": "Yuletide",
+      "url": "https://github.com/OldJobobo/omarchy-yuletide-theme"
+    },
+    {
       "name": "Yuugure",
       "url": "https://github.com/ItsABigIgloo/omarchy-yuugure-theme"
+    },
+    {
+      "name": "z0mbi3",
+      "url": "https://github.com/oliverwiemers/omarchy-z0mbi3-theme"
+    },
+    {
+      "name": "Zanshin",
+      "url": "https://github.com/moorgv/omarchy-zanshin-theme"
+    },
+    {
+      "name": "Zenburn v2",
+      "url": "https://github.com/bjarneo/omarchy-zenburn-v2-theme"
     },
     {
       "name": "Zhufeng Night",
       "url": "https://github.com/rwanglq-ctrl/omarchy-zhufeng-night-theme"
     },
     {
+      "name": "Zomarchy",
+      "url": "https://github.com/nico-m-dev/omarchy-zomarchy-theme"
+    },
+    {
       "name": "Zonda Zoom",
       "url": "https://github.com/twodogsdave/omarchy-zonda-zoom-theme"
+    },
+    {
+      "name": "Zonda Zoom",
+      "url": "https://github.com/dhh/omarchy-zonda-zoom-theme",
+      "slug": "zonda-zoom-dhh"
+    },
+    {
+      "name": "Zork",
+      "url": "https://github.com/OldJobobo/omarchy-zork-theme"
+    },
+    {
+      "name": "Zoro",
+      "url": "https://github.com/phaze7r/omarchy-zoro-theme"
     }
   ],
   "builtin": [
