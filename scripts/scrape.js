@@ -1,5 +1,4 @@
 // Read src/data/themes.json → fetch each theme from GitHub → write src/data/themes-data.json
-// Replaces the Cloudflare Worker scraper.
 
 import fs from "node:fs";
 import path from "node:path";
