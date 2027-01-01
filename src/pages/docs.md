@@ -1,18 +1,17 @@
 ---
 layout: ../layouts/Prose.astro
 title: API docs
-description: Free, read-only JSON API for the Omarchy Themes catalog. No key needed.
+description: The Omarchy Themes API is deprecated and stops working on August 1, 2027.
 ---
 
 # Omarchy Themes API
 
-The Omarchy Themes API is a free, read-only JSON copy of the theme catalog. Use it to search themes by name or color, show a palette, or hand a user the right install command. It is rebuilt each day from GitHub.
+**This API is deprecated and stops working on August 1, 2027.** The gallery has closed. Until then the API keeps serving the final catalog as read-only JSON. The data no longer changes, so a repository may have moved or changed since. Check it before you install from it.
 
 - **Base URL:** `https://omarchytheme.com`
 - **Authentication:** none. There are no keys and no sign-up.
 - **Format:** JSON. Errors are `application/problem+json`.
 - **OpenAPI:** [/openapi.json](/openapi.json)
-- **For agents:** [/llms.txt](/llms.txt)
 
 ## Endpoints
 
@@ -52,7 +51,7 @@ Each theme has `slug`, `name`, `description`, `author`, `repository`, `stars`, `
 curl https://omarchytheme.com/api/v1/themes/catppuccin.json
 ```
 
-The slug is the last part of the theme's page URL. For `https://omarchytheme.com/themes/catppuccin/` it is `catppuccin`.
+Slugs come from the full list. `page_url` and `markdown_url` point at gallery pages that no longer exist.
 
 If a theme has `security_warnings`, show them to the user before they install it. They list anything the theme does beyond setting colors.
 
@@ -71,22 +70,10 @@ A missing theme or path returns status `404` with a JSON problem body:
 }
 ```
 
-## Versioning
+## Deprecation
 
-The major version is in the path: `/api/v1/`. New fields can appear in v1 at any time, so ignore fields you do not know. A breaking change will ship as `/api/v2/`.
-
-### Deprecation and sunset policy
-
-When a version is deprecated, every response from it carries a `Deprecation` header (RFC 9745) and a `Sunset` header (RFC 8594) with the date it stops working, at least six months later. We also note it here and in [/llms.txt](/llms.txt). No version is deprecated today.
+Every response carries a `Deprecation` header (RFC 9745) and a `Sunset` header (RFC 8594) with the date the API stops working. There will be no `/api/v2/`.
 
 ## Rate limits
 
-The API is static files on a CDN, so we do not count your requests. Please keep to the fair-use limit that every API response states in its `RateLimit-Policy` and `X-RateLimit-Limit` headers: 60 requests a minute. The data changes once a day, so caching `/api/v1/themes.json` for an hour is plenty. If we ever do throttle you, you will get status `429` with a `Retry-After` header.
-
-## Markdown pages
-
-Every page on the site also comes as Markdown. Send `Accept: text/markdown`, or add `index.md` to the page URL:
-
-```bash
-curl -H 'Accept: text/markdown' https://omarchytheme.com/themes/catppuccin/
-```
+The API is static files on a CDN, so we do not count your requests. Please keep to the fair-use limit that every API response states in its `RateLimit-Policy` and `X-RateLimit-Limit` headers: 60 requests a minute. The data no longer changes, so you can download `/api/v1/themes.json` once and keep it. If we ever do throttle you, you will get status `429` with a `Retry-After` header.

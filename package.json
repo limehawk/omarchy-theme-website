@@ -14,10 +14,6 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.5.3",
-    "marked": "^18.4.4",
-    "sanitize-html": "^2.19.0",
-    "sharp": "^0.35.6",
-    "smol-toml": "^1.9.1",
     "tailwindcss": "^4.3.5",
     "wrangler": "^4.177.0"
   }

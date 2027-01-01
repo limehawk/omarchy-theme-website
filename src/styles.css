@@ -1,16 +1,6 @@
 @import "tailwindcss" source(none);
 
 @source "./**/*.{astro,js}";
-@source "../scripts/colors.js";
-
-@font-face {
-  font-family: "Symbols Nerd Font";
-  src: url("/fonts/symbols-nerd.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+E000-F8FF, U+F0000-FFFFD;
-}
 
 @custom-variant dark (&:is(.dark *));
 
@@ -81,113 +71,7 @@
   .font-sans { font-family: var(--font-sans); }
 }
 
-@layer components {
-  .btn-primary, .btn-outline {
-    font-size: 0.75rem;
-    line-height: 1rem;
-    font-weight: 500;
-    transition: opacity 150ms, background-color 150ms;
-  }
-  .btn-primary {
-    background: var(--primary);
-    color: var(--primary-foreground);
-    border: 1px solid transparent;
-  }
-  .btn-primary:hover { opacity: 0.9; }
-  .btn-outline {
-    background: transparent;
-    color: var(--foreground);
-    border: 1px solid var(--border);
-  }
-  .btn-outline:hover { background: var(--accent); }
-
-  .badge {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.125rem 0.5rem;
-    border-radius: var(--radius-md);
-    background: var(--secondary);
-    color: var(--secondary-foreground);
-    font-size: 0.75rem;
-    font-weight: 500;
-  }
-
-  .badge-outline {
-    display: inline-flex;
-    align-items: center;
-    padding: 0.125rem 0.5rem;
-    border-radius: var(--radius-md);
-    background: transparent;
-    color: var(--muted-foreground);
-    border: 1px solid var(--border);
-    font-size: 0.75rem;
-    transition: color 150ms, border-color 150ms;
-  }
-  .badge-outline:hover { color: var(--foreground); border-color: var(--foreground); }
-
-  .pill {
-    display: inline-flex;
-    align-items: center;
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    line-height: 1rem;
-    padding: 0.125rem 0.625rem;
-    border-radius: var(--radius-md);
-    border: 1px solid var(--border);
-    color: var(--muted-foreground);
-    background: transparent;
-    cursor: pointer;
-    transition: color 150ms, border-color 150ms, background-color 150ms;
-  }
-  .pill:hover { color: var(--foreground); }
-  .pill.is-active {
-    background: var(--primary);
-    color: var(--primary-foreground);
-    border-color: transparent;
-  }
-
-  .color-dot { opacity: 0.6; }
-  .color-dot:hover { opacity: 1; }
-  .color-dot.is-active {
-    opacity: 1;
-    box-shadow: 0 0 0 2px var(--background), 0 0 0 4px var(--foreground);
-    transform: scale(1.1);
-  }
-
-  .readme-body table {
-    border-collapse: separate;
-    border-spacing: 1rem 0.4rem;
-  }
-  .readme-body td:has(> .readme-swatch:only-child) {
-    width: 1.75rem;
-    padding-right: 0.25rem;
-    padding-left: 0;
-  }
-  .readme-body td:has(> .readme-swatch:only-child) + td {
-    padding-left: 0.25rem;
-  }
-}
-
-/* Hide the browser's native search-input clear button — we render our own */
-input[type="search"]::-webkit-search-cancel-button,
-input[type="search"]::-webkit-search-decoration {
-  -webkit-appearance: none;
-  appearance: none;
-}
-
-/* Hero image vs terminal toggle on browse-page cards */
-.hero-terminal { display: none; }
-[data-theme-grid].view-terminal .hero-screenshot { display: none; }
-[data-theme-grid].view-terminal .hero-terminal { display: block; }
-
-/* Animate pulse for cursor blink */
-@keyframes pulse-cursor {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
-}
-.animate-pulse { animation: pulse-cursor 1.2s ease-in-out infinite; }
-
-/* About, contact, privacy, and docs pages (Markdown in src/pages) */
+/* Privacy and API docs pages (Markdown in src/pages) */
 .prose-page { line-height: 1.7; color: var(--muted-foreground); }
 .prose-page h1 { font-family: var(--font-mono); font-size: 1.875rem; font-weight: 700; color: var(--foreground); margin-bottom: 1.5rem; }
 .prose-page h2 { font-family: var(--font-mono); font-size: 1.125rem; font-weight: 600; color: var(--foreground); margin: 2.5rem 0 0.75rem; }
