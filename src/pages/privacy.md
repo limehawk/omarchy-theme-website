@@ -17,11 +17,11 @@ Omarchy Themes has no accounts, no sign-in, no ads, and no tracking cookies. Thi
 ## Other services your browser contacts
 
 - **Google Fonts.** Pages load the JetBrains Mono and Workbench fonts from Google, so Google receives your IP address. See [Google's privacy policy](https://policies.google.com/privacy).
-- **GitHub.** Theme READMEs show images from the theme's GitHub repository, so GitHub receives your IP address when you open a theme page. Links to GitHub take you to GitHub, under [its privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+- **GitHub.** Links to GitHub take you to GitHub, under [its privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## What we do not do
 
-We do not sell or share data, run ad or social trackers, or store anything in your browser. The browse page keeps your filters in the URL, not in storage.
+We do not sell or share data, run ad or social trackers, or store anything in your browser.
 
 ## Questions
 
