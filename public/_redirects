@@ -1,0 +1,4 @@
+# Redirects win over files, so an old page still in the cache can't show.
+/themes/* / 302
+/about/* / 302
+/contact/* / 302

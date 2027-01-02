@@ -8,7 +8,7 @@ Omarchy now has its own theme marketplace, built into the desktop, so there's no
 
 ## What is left
 
-- **The API** serves the final catalog, which no longer changes, until August 1, 2027. See the [API docs](https://omarchytheme.com/docs/).
+- **The API** serves the final catalog, which no longer changes, until March 1, 2027. See the [API docs](https://omarchytheme.com/docs/).
 - **The code** for the full gallery is in this repository's history.
 
 New themes are no longer accepted here.

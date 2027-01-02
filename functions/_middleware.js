@@ -4,7 +4,7 @@ const API_HEADERS = {
   "RateLimit-Policy": '"fair-use";q=60;w=60',
   "X-RateLimit-Limit": "60",
   "Deprecation": "@1798761600", // January 1, 2027
-  "Sunset": "Sun, 01 Aug 2027 00:00:00 GMT",
+  "Sunset": "Mon, 01 Mar 2027 00:00:00 GMT",
 };
 
 export async function onRequest({ request, next }) {
