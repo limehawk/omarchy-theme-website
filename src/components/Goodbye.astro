@@ -1,6 +1,14 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import { API_SUNSET } from "../lib/site.js";
+
+const shots = [
+  { name: "themes", alt: "The browse page, with search, filters and theme cards" },
+  { name: "home", alt: "The home page, with a short introduction and the newest themes" },
+  { name: "colors", alt: "The browse page filtered to green themes" },
+  { name: "terminal", alt: "The browse page showing each theme as a terminal window" },
+  { name: "theme", alt: "The page for the Lumon theme, with its color palette and install command" },
+];
 ---
 <Layout path="/">
   <div class="mx-auto max-w-6xl px-6 py-20 sm:py-32">
@@ -22,9 +30,13 @@ import { API_SUNSET } from "../lib/site.js";
       </div>
     </div>
     <figure class="mt-16 max-w-3xl space-y-4">
-      <a href="/screenshots/browse.webp" class="block overflow-hidden rounded-xl border border-border">
-        <img src="/screenshots/browse-800.webp" srcset="/screenshots/browse-800.webp 800w, /screenshots/browse-1600.webp 1600w" sizes="(min-width: 816px) 768px, calc(100vw - 48px)" width="1600" height="900" loading="lazy" decoding="async" alt="The omarchytheme.com browse page, with search, filters and theme cards" class="block h-auto w-full" />
-      </a>
+      <div class="grid gap-4 sm:grid-cols-2">
+        {shots.map(({ name, alt }, i) => (
+          <a href={`/screenshots/${name}.webp`} class:list={["block overflow-hidden rounded-xl border border-border", i === 0 && "sm:col-span-2"]}>
+            <img src={`/screenshots/${name}-800.webp`} srcset={`/screenshots/${name}-800.webp 800w, /screenshots/${name}-1600.webp 1600w`} sizes={`(min-width: 816px) ${i === 0 ? 768 : 376}px, (min-width: 640px) ${i === 0 ? "calc(100vw - 48px)" : "calc(50vw - 32px)"}, calc(100vw - 48px)`} width="1600" height="900" loading="lazy" decoding="async" alt={alt} class="block h-auto w-full" />
+          </a>
+        ))}
+      </div>
       <figcaption class="text-sm text-muted-foreground">Here's how it looked when we closed, January 2027.</figcaption>
     </figure>
   </div>
