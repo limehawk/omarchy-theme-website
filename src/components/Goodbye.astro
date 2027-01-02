@@ -4,7 +4,7 @@ import { API_SUNSET } from "../lib/site.js";
 ---
 <Layout path="/">
   <div class="mx-auto max-w-6xl px-6 py-20 sm:py-32">
-    <div class="max-w-xl space-y-6">
+    <div class="max-w-xl space-y-8">
       <div class="font-mono text-sm text-muted-foreground space-y-1">
         <div>
           <span>[</span><span class="text-green-400/60">user@omarchy</span><span class="text-blue-400/60"> ~</span><span>]$ </span><span class="text-foreground">exit</span>
@@ -12,19 +12,13 @@ import { API_SUNSET } from "../lib/site.js";
         <div>logout</div>
       </div>
       <h1 class="font-mono text-3xl sm:text-4xl font-bold tracking-tight text-foreground">it was fun while it lasted</h1>
-      <p class="text-base sm:text-lg text-muted-foreground leading-relaxed">
-        omarchytheme.com has closed. Thank you to everyone who made a theme, shared one, or came by looking for a new one.
-      </p>
-      <p class="text-base sm:text-lg text-muted-foreground leading-relaxed">
-        Why? Omarchy now has its own theme marketplace, built right into the desktop. It does most of what we did here, and then some. So there's no need for ours anymore. Find your next theme at <a href="https://themes.omarchy.org" class="text-foreground underline underline-offset-4 hover:no-underline">themes.omarchy.org</a>.
-      </p>
-      <p class="text-base sm:text-lg text-muted-foreground leading-relaxed">
-        We'll keep <a href="/docs/" class="text-foreground underline underline-offset-4 hover:no-underline">the API</a> going until {API_SUNSET}.
-      </p>
-      <p class="text-base sm:text-lg text-muted-foreground leading-relaxed">
-        Want to keep up with us? Follow along on <a href="https://github.com/limehawk" class="text-foreground underline underline-offset-4 hover:no-underline">GitHub</a> or at <a href="https://limehawk.io" class="text-foreground underline underline-offset-4 hover:no-underline">limehawk.io</a>. Limehawk is a managed service provider (MSP) in Knoxville, Tennessee. We run the technology behind East Tennessee businesses: security, automation, Microsoft 365, and infrastructure.
-      </p>
-      <p class="text-base sm:text-lg text-foreground">Corey</p>
+      <div class="space-y-8 text-base sm:text-lg text-muted-foreground leading-relaxed">
+        <p>I've closed omarchytheme.com. Thank you to everyone who made a theme, shared one, or just came by to look.</p>
+        <p>Omarchy has its own theme marketplace now, built right into the desktop. It does most of what we did here (and then some). Your next theme is probably at <a href="https://themes.omarchy.org" class="text-foreground underline underline-offset-4 hover:no-underline">themes.omarchy.org</a>.</p>
+        <p><a href="/docs/" class="text-foreground underline underline-offset-4 hover:no-underline">The API</a> stays up until {API_SUNSET}.</p>
+        <p>We're still around at Limehawk, our managed IT company (MSP) based in Knoxville, Tennessee. We help businesses all over the East Coast, from Connecticut to Miami, with security, automation, Microsoft 365, Google Workspace and a lot more. Check out <a href="https://limehawk.io" class="text-foreground underline underline-offset-4 hover:no-underline">limehawk.io</a> to see everything we do, or follow along on <a href="https://github.com/limehawk" class="text-foreground underline underline-offset-4 hover:no-underline">GitHub</a>.</p>
+        <p class="pt-4 text-foreground">Corey</p>
+      </div>
     </div>
   </div>
 </Layout>
