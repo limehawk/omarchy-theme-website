@@ -3,5 +3,5 @@
 > omarchytheme.com, a community gallery of themes for the Omarchy Linux desktop, has closed.
 
 - Why it closed: Omarchy now has its own theme marketplace, built into the desktop: https://themes.omarchy.org
-- The JSON API is deprecated. Until August 1, 2027 it serves the final catalog, which no longer changes: https://omarchytheme.com/api/v1/themes.json
+- The JSON API is deprecated. Until March 1, 2027 it serves the final catalog, which no longer changes: https://omarchytheme.com/api/v1/themes.json
 - API docs: https://omarchytheme.com/docs/

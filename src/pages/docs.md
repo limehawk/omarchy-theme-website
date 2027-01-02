@@ -1,12 +1,12 @@
 ---
 layout: ../layouts/Prose.astro
 title: API docs
-description: The Omarchy Themes API is deprecated and stops working on August 1, 2027.
+description: The Omarchy Themes API is deprecated and stops working on March 1, 2027.
 ---
 
 # Omarchy Themes API
 
-**This API is deprecated and stops working on August 1, 2027.** The gallery has closed. Until then the API keeps serving the final catalog as read-only JSON. The data no longer changes, so a repository may have moved or changed since. Check it before you install from it.
+**This API is deprecated and stops working on March 1, 2027.** The gallery has closed. Until then the API keeps serving the final catalog as read-only JSON. The data no longer changes, so a repository may have moved or changed since. Check it before you install from it.
 
 - **Base URL:** `https://omarchytheme.com`
 - **Authentication:** none. There are no keys and no sign-up.

@@ -41,5 +41,5 @@ test("every API response is marked deprecated, with one sunset date everywhere",
   }
   expect(missing.status).toBe(404);
   expect((await missing.json()).code).toBe("not_found");
-  for (const file of ["docs/index.html", "llms.txt", "openapi.json"]) expect(readOut(file)).toContain(API_SUNSET);
+  for (const file of ["docs/index.html", "llms.txt", "openapi.json", "index.html"]) expect(readOut(file)).toContain(API_SUNSET);
 });
